@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 7</title>
+</head>
+<style>
+
+ @import url('https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.child{
+    color: darkgreen;
+}
+h2.oblique~.p{
+font-style: oblique;
+color: blueviolet;
+font-weight: bolder;
+padding: 12px;
+}
+input:focus{
+    background-color: lightyellow;
+    border: 2px solid orange;
+    outline: none;
+}
+tr:nth-child(even){
+    background-color: lightblue;
+}
+.larger::first-letter{
+     text-transform: uppercase;
+     font-size: 200%;
+}
+.one::selection {
+    background-color: orange;
+    color: white;
+}
+.element{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 10vh; 
+}
+
+.progress-ring {
+  width: 150px;
+  height: 150px;
+  border-radius: 150%;
+  background: conic-gradient(#14803f)
+}
+.inner-circle {
+  width: 85%; 
+  height: 85%;
+  border-radius: 50%;
+  margin: auto; 
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+header{
+    background: linear-gradient(to right, rgba(69, 8, 8, 0.5),rgba(57, 168, 43, 0.7));
+}
+.dynamic ul{
+    list-style-type:none;
+    margin: 0%;
+    padding: 0%;
+    background-color: #bcd8b9;
+    overflow: hidden;
+}
+.dynamic li{
+     float: left;
+     transition:background-color 0.3s ease;
+}
+.dynamic li a{
+    display: block;
+    text-align: center;
+    text-decoration: noun;
+    background-color: hsl(hue, saturation, lightness);
+    
+}
+.dynamic:hover{
+    color: rgb(5, 69, 26);
+}
+ .linear{
+     background-image: repeating-linear-gradient(
+    45deg, #0d470f,  #f0f0f0 10px, #e0e0e0 10px, #e0e0e0 20px );
+ }  
+.footer-gradient {
+    background: radial-gradient( circle at bottom right, #4a0e4e 0%, #9b1d7d 25%, #ff5e62 50%, #ff9966 75%, #ffc700 100% );
+    height: 150px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 1.5em;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+@keyframes rotateColors {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+.color-wheel {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    border: none;
+    border-radius: 50%; 
+    background-color: #333; 
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    overflow: hidden; 
+    transition: all 0.3s ease;
+    z-index: 1; 
+}
+.color-wheel::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: conic-gradient( #ff0000 0deg, #ff7f00 45deg, #ffff00 90deg,  #00ff00 135deg,  #0000ff 180deg,  #4b0082 225deg, #9400d3 270deg, #ff0000 360deg );
+    border-radius: 50%;
+    transform: scale(0); 
+    opacity: 0;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    z-index: -1; 
+}
+.color-wheel:hover::before {
+    opacity: 1;
+    transform: scale(1.1); 
+    animation: rotateColors 4s linear infinite;
+}
+.banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #007bff; 
+    color: white;
+}
+.banner-text {
+    font-size: 3vmin; 
+    padding: 2vmin 4vmin; 
+    margin: 0; 
+    border: 2px solid white; 
+}
+.border-radius{
+  width: 15vmax;
+  height: 15vmax;
+  border-radius: 50%;
+  background-color: #899c1e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 5vmax;
+}
+.font-size {
+  font-size: 1.2em;
+  padding: 0.8rem 1.5rem;
+  background-color: #007bff;
+  color: white; 
+  border: none; 
+  border-radius: 0.3rem; 
+  cursor: pointer; 
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+.font-size:hover {
+  background-color: #b55794; 
+}
+img {
+  max-width: 800px; 
+  width: 100%; 
+  height: auto; 
+  display: block; 
+}
+.hero-section {
+    height: 55vh; 
+    border: 5px solid #333; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 20px;
+    box-sizing: border-box; 
+}
+
+.hero-section h1 {
+    font-size: 3em;
+    margin: 0 0 10px 0;
+}
+
+.hero-section p {
+    font-size: 1.2em;
+    margin: 0 0 20px 0;
+}
+
+.hero-section a {
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+@media (max-width: 768px) {
+    .hero-section {
+        height: 55vh; 
+    }
+ .hero-section h1 {
+        font-size: 2em; 
+    }
+}
+html {
+    font-size: 16px; 
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 2rem; 
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem; 
+}
+
+.item {
+    width: 32%; 
+    background-color: #f4f4f4;
+    border: 1px solid #ddd;
+    padding: 1rem;
+    box-sizing: border-box; 
+}
+
+h2 {
+    font-size: 1.5em; 
+    margin-top: 0;
+}
+
+p {
+    font-size: 1em; 
+    line-height: 1.5em; 
+}
+
+.button {
+    font-size: 0.9em;
+    padding: 0.5em 1em; 
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+.light-text {
+  font-weight: 300;
+}
+.blockquote {
+  line-height: 2;
+}
+.px{
+    letter-spacing: 1px;
+}
+.text h2{
+    text-transform: none;
+}
+.font-family{
+    font-family: Verdana, Geneva, sans-serif;
+}
+.lobster{
+    font-family: lobster;
+}
+.scroll{
+  background-image:url(window.jpg); 
+  background-attachment: scroll;
+  width: 100%;
+  height: 100px; 
+  overflow: scroll; 
+  border: 1px solid #ccc; 
+  white-space: nowrap; 
+}
+.dotted{
+  border-style: dotted;
+  border-color: green;
+  border-width: 4px;
+}
+.shadow-heading {
+  font-size: 4em;
+  color: #333; 
+  text-shadow: 2px 2px 4px rgba(41, 36, 36, 0.5); 
+  transition: text-shadow 0.3s ease-in-out; 
+}
+
+.shadow-heading:hover {
+  text-shadow: 2px 2px 4px rgba(255, 0, 0, 0.7); 
+}
+.panel {
+    border-left: 6px solid orange;
+    padding: 20px;              
+    background-color: #e058ac;    
+    margin: 15px 0;              
+    border-radius: 4px;            
+    font-family: sans-serif;       
+}
+.banner {
+  width: 100%; 
+  height: 200px; 
+  background: linear-gradient(to right, #ff7e5f, #feb47b); 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  color: white; 
+  text-align: center; 
+}
+.banner h1 {
+  margin: 0; 
+  font-size: 2.5em;
+}
+.banner p {
+  margin: 0; 
+  font-size: 1.2em;
+}
+.scroll-box {
+   border: 1px solid #ccc;
+   width: 300px; 
+   height: 150px; 
+   overflow: scroll; 
+   padding: 10px;
+   background-color: #f9f9f9;
+  }
+.clickable {
+  padding: 10px 15px;
+}
+.blog-container {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px; 
+}
+blockquote {
+    border: 3px solid black; 
+    padding: 20px;          
+    margin: 20px 0;           
+    background-color: #0b600b; 
+    font-style: italic;       
+}
+blockquote footer {
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #7a1515;
+}
+.grid-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; 
+  padding: 20px; 
+}
+
+.grid-item {
+  flex-basis: calc(33.333% - 13.333px); 
+  background-color: #007bff;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 5px;
+  box-sizing: border-box; 
+}
+.card {
+  width: 300px;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1), 0 6px 20px rgba(0, 0, 0, 0.1); 
+  box-sizing: border-box; 
+  background-color: #6b2d2d; 
+  border: 1px solid black; 
+  font-family: sans-serif;
+  color: #333;
+}
+.card h2 {
+  margin-top: 0;
+  color: #0056b3;
+}
+.card p {
+  margin-bottom: 0;
+  line-height: 1.5;
+}
+
+
+
+
+
+</style>
+<body>
+    <h1>1.Use a child selector to style only direct child element</h1>
+    <section>
+        <p class="child">
+            A temple is a building dedicated to the worship of a god or gods, serving as a sacred space for prayer, meditation, and religious ceremonies. Temples vary in design across different religions and cultures, from the ancient Greek and Roman structures to elaborate Hindu and Buddhist temples, and are also used for learning and performing sacred ordinances in religions like the Church of Jesus Christ of Latter-day Saints. 
+        </p>
+    </section>
+    
+    <h1>2.Use general sibiling selector to style all p tags</h1>
+    <h2 class="oblique">A place of worship:</h2>
+    <p class="p">Temples are houses of worship where people gather to pray, perform rituals, and participate in religious ceremonies. </p>
+
+    <h1>3.Add a focus style to all input tag that changes background color.</h1>
+        <label for="name">Enter user name</label>
+        <input type="text" id="name" name="username"><br>
+        <label for="password">Enter Password</label>
+        <input type="password" id="Password" name="user_password"><br>
+        <label for="mail">Enter email</label>
+        <input type="email" id="Mail" name="user_email">
+
+    <h1>4.Use tr:nth-child(even) to style even-numbered table rows with a light blue background.</h1>
+    <table border="1">
+        <tr>
+           <th> Name</th>
+           <th> Age</th> 
+           <th>Occupation</th> 
+           <th> Experience</th>
+        </tr>
+        <tr>
+            <td>Arun</td>
+            <td>27</td>
+            <td>Engineer</td>
+            <td>3 years</td>
+        </tr>
+        <tr>
+            <td>Karthik</td>
+            <td>29</td>
+            <td>Developer</td>
+            <td>5 years</td>
+        </tr>
+        <tr>
+            <td>shanmugam</td>
+            <td>35</td>
+            <td>civil engineering</td>
+            <td>8 years</td>
+        </tr>
+        
+    </table>
+
+    <h1>5.Use ::first-letter to make the first letter of every p tag uppercase and 200% larger.</h1>
+        <p class="larger">
+            The religions for which the terms are used include the great majority of ancient religions that are now extinct, such as the Ancient Egyptian religion and the Ancient Greek religion. Among religions still active: Hinduism (whose temples are called mandir or kovil), Buddhism (whose temples are called vihara), Sikhism (whose temples are called gurudwara), Jainism (whose temples are sometimes called derasar), Zoroastrianism (whose temples are sometimes called agiary), the Baháʼí Faith (which are often simply referred to as Baháʼí House of Worship), Taoism (which are sometimes called daoguan), Shinto (which are often called jinja), Confucianism (which are sometimes called the Temple of Confucius).
+        </p>
+
+    <h1>6.Use ::selection to change selected text background to orange and text color to white.</h1>
+    <head class="one">Highlight this paragraph to see it change to a blue background and yellow text.</head>
+
+    <h1>7.Apply a conic gradient to a progress ring or circular element inside a section.</h1>
+     <section class="element">
+         <div class="progress-ring">
+         <div class="inner-circle">
+            <span class="percentage">Good Morning</span>
+         </div>
+         </div>
+    </section>
+
+    <h1>8.Combine rgba() and a linear gradient to create a semi-transparent fading background for a header.</h1>
+    <header>
+        <nav>
+            <a href="index.html">Home</a><br>
+            <a href="product.html">All Products</a>
+        </nav>
+    </header>
+
+    <h1>9.Use HSL to create a dynamic hover color effect for all li elements inside a navigation bar.</h1>
+        <nav class="dynamic">
+        <ul>
+          <li><a href="#">Home</a></li><br>
+          <li><a href="#">About</a></li><br>
+          <li><a href="#">Services</a></li><br>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        </nav>
+    
+    
+    <h1>10.Add a repeating linear gradient as a background pattern to the body element.</h1>
+    <p class="linear">
+    Paragraph writing involves organizing a group of related sentences around a single topic to create a clear and coherent passage. A strong paragraph typically includes a topic sentence that introduces the main idea, several supporting sentences that provide evidence, examples, and explanations, and a concluding sentence that summarizes the idea or transitions to the next point. The key elements of effective paragraphs are unity, coherence, a clear topic sentence, and sufficient development. 
+    </p>
+
+    <h1>11.Create a multicolor radial gradient with multiple color stops for a stylish footer design.</h1>
+    <footer class="footer-gradient">
+    <p>Your stylish footer content goes here &copy; 2025</p>
+    </footer>
+
+    <h1>12.Use a conic gradient that rotates colors on hover for a circular button with class .color-wheel.</h1>
+    <button class="color-wheel">Hover Me</button>
+
+    <h1>13.Use vmin to set both font-size and padding of a responsive banner text.</h1>
+    <div class="banner">
+    <p class="banner-text">A paragraph is a series of sentences that are organized and coherent, and are all related to a single topic. Almost every piece of writing you do that is longer than a few sentences should be organized into paragraphs. This is because paragraphs show a reader where the subdivisions of an essay begin and end, and thus help the reader see the organization of the essay and grasp its main points.</p>
+    </div>
+
+    <h1>14.Use vmax to define the border-radius of a circular icon so that it scales with the larger viewport side.</h1>
+    <p class="border-radius">
+        Hello
+    </p>
+
+    <h1>15.Style a button using rem for padding and em for font-size.</h1>
+    <button class="font-size">Submit</button>
+
+    <h1>16.Set a maximum width for an image using px and a responsive width using %.</h1>
+    <img class="maximum" src="images.jpg" width="200">
+
+    <h1>17.Use a combination of vh for height and px for border to design a responsive hero section.</h1>
+    <div class="hero-section">
+    <h1>Topic Sentence: </h1>
+    <p>This is the most important sentence, usually at the beginning, and introduces the main idea of the paragraph. It should clearly state the paragraph's controlling idea. </p>
+    <a href="#more">Learn More</a>
+    </div>
+
+    <h1>18.Apply em, rem, and % together in a single layout to control font size, padding, and element width respectively.</h1>
+     <div class="container">
+        <div class="item">
+            <h2>Topic Sentence</h2>
+            <p>This is the most important sentence, usually at the beginning, and introduces the main idea of the paragraph. It should clearly state the paragraph's controlling idea. </p>
+            <a href="#" class="button">Learn More</a>
+        </div>
+        <div class="item">
+            <h2>Supporting Sentences:</h2>
+            <p> These sentences come in the middle and elaborate on the topic sentence by providing evidence, examples, and explanations. They should all relate back to the topic sentence and build upon it. wqw</p>
+            <a href="#" class="button">Learn More</a>
+        </div>
+        <div class="item">
+            <h2>Concluding Sentence</h2>
+            <p>This sentence is placed at the end and summarizes the main point, provides a final thought, or acts as a transition to the next paragraph. </p>
+            <a href="#" class="button">Learn More</a>
+        </div>
+    </div>
+    <h1>19.Set font-weight: 300 to apply a thin font to all text inside an element with class .light-text.</h1>
+    <div class="light-text">
+      Vetri Technology Solutions
+    </div>
+
+    <h1>20.Add line-height: 2 to increase spacing in a blockquote</h1>
+    <p class="blockquote">
+        Paragraph writing involves crafting a group of related sentences that develop a single, central idea, typically following a structure of a topic sentence, supporting sentences, and a concluding sentence. A good paragraph has a logical flow, focuses on one topic, and uses transition words to connect ideas smoothly. 
+    </p>
+
+    <h1>21.Use letter-spacing: 1px to slightly increase spacing between letters in a nav menu.</h1>
+      <nav class="px">
+        <a href="#home">Home</a><br>
+        <a href="#about">About</a><br>
+        <a href="#services">Services</a><br>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <h1>22.Use text-transform: none to keep the text in its original form for a heading.</h1>
+    <h2 class="text">
+        BOX SIZING PROPERTIES
+    </h2>
+
+    <h1>23.Add a web-safe font fallback stack like Verdana, Geneva, sans-serif to a main tag.</h1>
+    <main class="font-family">
+    <h1>Purpose:</h1>
+    <p>People travel for many reasons, including vacations (tourism), business, visiting friends and family, or for educational and spiritual purposes like pilgrimages.</p>
+    </main>
+
+    <h1>24.Create a custom font style using Google Font 'Lobster' and apply it to an element with class .logo.</h1>
+    <p class="lobster">
+        Travel is the movement of people between different locations, done for various reasons such as leisure, business, and visiting family. It involves exploring new places, cultures, and experiences, and can offer benefits like stress reduction, improved problem-solving skills, and personal growth
+    </p>
+
+    <h1>25.Apply a background-attachment: scroll to make the background move with the content.</h1>
+    <p class="scroll">
+        Travel is the movement of people between different locations, done for various reasons such as leisure, business, and visiting family. It involves exploring new places, cultures, and experiences, and can offer benefits like stress reduction, improved problem-solving skills, and personal growth. Travel can be a solo or group activity, undertaken using different modes of transport, and can range from local day trips to international voyages. 
+        Movement: It is the act of moving from one geographic location to another, whether by foot, car, train, plane, or boat.
+        Purpose: People travel for many reasons, including vacations (tourism), business, visiting friends and family, or for educational and spiritual purposes like pilgrimages.
+        Scope: Travel can be local, within your own country, or international. It can also include short trips or longer journeys, and can be a one-way or round-trip experience. 
+    </p>
+
+    <h1>26.Use border-style: dotted with border-color: green and border-width: 4px on an image.</h1>
+    <img class="dotted" src="dog.jpg" width="100">
+
+    <h1>27.Create a shadowed heading using text-shadow and change its color on hover.</h1>
+    <h2 class="shadow-heading">Portfolio</h2>
+
+    <h1>28.Design a panel with border-left: 6px solid orange and some inner padding.</h1>
+    <div class="panel">
+    <p>Agriculture is the practice of cultivating land, raising crops, and rearing livestock to provide food and other products for human use. It is a foundational activity for civilization, providing food, supporting economies, and driving rural development</p>
+    </div>
+
+    <h1>29.Create a full-width banner with a fixed height and a background gradient.</h1>
+    <div class="banner">
+    <h1>Welcome to Our VTS</h1><br>
+    <p>VTS is the No.1 Software Training Institute in Tamilnadu Based out of Tenkasi & Tirunelveli providing 100% placement in our own IT Startup Vetri IT Systems to the graduated students from IT and Non-IT streams After Interview.</p>
+    </div>
+
+    <h1>30.Use overflow: scroll on a small box with lots of text content and a fixed height.</h1>
+      <div class="scroll-box">
+        <p>This is a small box with a fixed height and lots of text content. The purpose is to demonstrate the use of `overflow: scroll` to make the content scrollable when it exceeds the defined dimensions of the box. As you can see, this paragraph contains a significant amount of text, more than can fit within the initial view of the box. This ensures that scrollbars will appear, allowing the user to navigate through the entire content. The `overflow: scroll` property forces scrollbars to always be visible, even if the content does not currently overflow. If you prefer scrollbars to appear only when necessary, you can use `overflow: auto` instead.</p>
+        <p>Here's some more text to further illustrate the scrolling functionality. Imagine this as a long article, a detailed description, or any other content that needs to be presented within a confined space without losing any information. The scrollbars provide a clear visual cue that there is more content to be explored beyond the current view.</p>
+        <p>Final line of text to ensure the box has ample content to demonstrate the scrolling behavior effectively. This example showcases a practical application of CSS `overflow` property for managing content within constrained layouts.</p>
+    </div>
+
+    <h1>31.Add padding: 10px 15px to a button to increase clickable area without resizing the text.</h1>
+    <button class="clickable">reset</button>
+
+    <h1>32.Apply margin-bottom: 20px between each article in a blog layout.</h1>
+    <div class="blog-container">
+    <article>VTS is the No.1 Software Training Institute in Tamilnadu – Based out of Tenkasi & Tirunelveli providing 100% placement in our own IT Startup Vetri IT Systems to the graduated students from IT and Non-IT streams After Interview.</article>
+    <article>VTS has a team of highly experienced trainers who have worked on a wide range of projects and have a deep understanding of the development and testing process. We believe in providing hands-on training to our trainees, which helps them to gain practical experience and prepare them for real-world scenarios.</article>
+    </div>
+
+    <h1>33.Use a colored border and padding on a blockquote for emphasis.</h1>
+    <blockquote>
+        <p>The only way to do great work is to love what you do.</p>
+        <footer>— Steve Jobs</footer>
+    </blockquote>
+
+    <h1>34.Create a responsive grid layout with equal margins between items using CSS Flexbox gap or margin.</h1>
+    <div class="grid-container">
+       <div class="grid-item">Text Properties</div>
+       <div class="grid-item">Font Properties</div>
+       <div class="grid-item">Line Height</div>
+       <div class="grid-item">Letter Spacing</div>
+       <div class="grid-item">Content</div>
+       <div class="grid-item">Padding</div>
+    </div>
+
+    <h1>35.Use box-shadow and border-radius on a div with box-sizing: border-box for a modern card effect.</h1>
+    <div class="card">
+       <h2>Modern Card Title</h2>
+       <p>This is the content for the modern card. It demonstrates a simple, clean design using CSS for styling.</p>
+    </div>
+
+
+
+
+</body>
+</html>

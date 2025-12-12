@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINIPROJECT DAY10</title>
+</head>
+<style>
+    /*Task1*/
+    header{
+        background-color: #333;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+    }
+    .blog-grid{
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+    .main-content{
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: o o 10px rgba(0,0,0,0.1);
+        border: 2px solid rgb(245, 232, 232);
+        
+    }
+    .article{
+        margin-bottom: 20px;
+    }
+    .article h2{
+         font-size: 18px;
+    }
+    .article p{
+        font-size: 14px;
+        color: #666;
+    }
+    .sidebar{
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .sidebar h2{
+        margin-bottom: 10px;
+    }
+    .sidebar p{
+        color: #666;
+    }
+    @media(max-width:768px){
+        .blog-grid{
+            grid-template-columns: 1fr;
+            padding: 10px;
+        }
+
+    }
+    @media(max-width:480px){
+        .header{
+            padding: 10px;
+        }
+        .main-content, .sidebar{
+            padding: 10px;
+        }
+    }
+    /*Task2*/
+.magazine-grid {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "main sidebar"
+        "footer footer";
+    grid-template-columns: 2fr 1fr;
+    grid-column-gap: 20px;
+    grid-row-gap: 20px;
+    padding: 20px;
+}
+
+.headerone {
+    grid-area: header;
+    background-color: #140bb0;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.mainone {
+    grid-area: main;
+    background-color: #bde51e;
+    padding: 20px;
+}
+
+.sidebarone {
+    grid-area: sidebar;
+    background-color: #2089a9;
+    padding: 20px;
+}
+
+.footerone {
+    grid-area: footer;
+    background-color: #392cf1;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .magazine-grid {
+        grid-template-areas:
+            "header"
+            "main"
+            "sidebar"
+            "footer";
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .magazine-grid {
+        padding: 10px;
+    }
+    .header, .main, .sidebar, .footer {
+        padding: 10px;
+    }
+}
+/*Task2*/
+.product-showcase {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.product {
+    background-color: #f7f7f7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.product img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.product h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.product p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.product button {
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.product button:hover {
+    background-color: #3e8e41;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .product-showcase {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .product {
+        padding: 10px;
+    }
+}
+/*Task3*/
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    padding: 20px;
+}
+
+.photo {
+    overflow: hidden;
+}
+
+.photo img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.photo:hover img {
+    transform: scale(1.1);
+}
+
+.photo-1 {
+    grid-row: 1 / 3;
+    grid-column: 1 / 3;
+}
+
+.photo-2 {
+    grid-row: 1 / 2;
+    grid-column: 3 / 4;
+}
+
+.photo-3 {
+    grid-row: 2 / 3;
+    grid-column: 3 / 4;
+}
+
+.photo-4 {
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+}
+
+.photo-5 {
+    grid-row: 3 / 4;
+    grid-column: 2 / 4;
+}
+
+.photo-6 {
+    grid-row: 4 / 5;
+    grid-column: 1 / 3;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .photo-gallery {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .photo-gallery {
+        grid-template-columns: 1fr;
+    }
+    .photo-1, .photo-2, .photo-3, .photo-4, .photo-5, .photo-6 {
+        grid-row: auto;
+        grid-column: auto;
+    }
+}
+/*Task4*/
+ .dashboard {
+    display: flex;
+    height: calc(100vh - 40px); /* Adjust for footer height */
+}
+
+.sidebar {
+    width: 200px;
+    background-color: #333;
+    padding: 10px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-item {
+    background-color: #444;
+    color: #fff;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    background-color: #fff;
+}
+
+.main-content h2 {
+    margin-top: 0;
+}
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    background-color: #ccc;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    bottom: 0;
+
+}
+
+/*Task5*/
+.admin-panel {
+    display: grid;
+    grid-template-areas:
+        "nav nav"
+        "sidebar content"
+        "footer footer";
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: auto 1fr auto;
+    height: 80vh;
+}
+
+.nav {
+    grid-area: nav;
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: #f7f7f7;
+    padding: 20px;
+} 
+
+.content {
+    grid-area: content;
+    padding: 20px;
+}
+
+.widget-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.widget {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.footer {
+    grid-area: footer;
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+
+@media (max-width: 768px) {
+    .admin-panel {
+        grid-template-areas:
+            "nav"
+            "content"
+            "footer";
+        grid-template-columns: 1fr;
+    }
+    .sidebar {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .widget-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/*task6*/
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.course {
+    background-color: #f7f7f7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.course:hover {
+    transform: scale(1.05);
+}
+
+.course img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.course h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    display: flex;
+    height: 10px;
+    background-color: #ddd;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.progress {
+    background-color: #4CAF50;
+    border-radius: 10px;
+}
+
+.course p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .course-grid {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .course {
+        padding: 10px;
+    }
+}
+/*Task7*/
+.listings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-auto-rows: 250px;
+    gap: 20px;
+    padding: 20px;
+}
+
+.listing {
+    background-color: #f7f7f7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.listing:hover {
+    transform: scale(1.05);
+}
+
+.listing img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.listing h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.listing p {
+    font-size: 14px;
+    color: #666;
+}
+
+.listing-large {
+    grid-row: span 2;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .listings-grid {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .listing {
+        padding: 10px;
+    }
+}
+/*Task8*/
+.faq-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.faq {
+    background-color: #f7f7f7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.question {
+    cursor: pointer;
+}
+
+.answer {
+    display: none;
+    padding-top: 10px;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .faq-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+</style>
+<body>
+     <h1>1.My Blog</h1>
+    <header>My Blog</header>
+    <div class="blog-grid">
+        <main class="main-content">
+            <article class="article">
+                <h2>Article 1</h2>
+                <p>Lorem ipusm dolor sit amet, consectetur adipiscing elit.Nulla facilisi.</p>
+            </article>
+            <article class="article">
+                <h2>Article 2</h2>
+                <p>Quisque ac just et eros scelerisque laoreet.Fusce non neque id purus.</p>
+            </article>
+            <article class="article">
+                <h2>Article 3</h2>
+                <p>Aliquam erat volutpat.Vestibulum ante ipsum primis in faucibus orci luctus.</p>
+            </article>
+        </main>
+        <aside class="sidebar">
+            <h2>Sidebar</h2>
+            <p>Related content,categories,or advertisements can go here.</p>
+        </aside>
+    </div>
+
+    <h1>2.Product Showcase</h1>
+      <div class="product-showcase">
+        <div class="product">
+            <img src="earbuds.webp" alt="Product 1">
+            <h2>Product 1</h2>
+            <p>$19.99</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="product">
+            <img src="headphone.jpeg" alt="Product 2">
+            <h2>Product 2</h2>
+            <p>$29.99</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="product">
+            <img src="smart watch.webp" alt="Product 3">
+            <h2>Product 3</h2>
+            <p>$39.99</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="product">
+            <img src="earbuds.webp" alt="Product 4">
+            <h2>Product 4</h2>
+            <p>$49.99</p>
+            <button>Buy Now</button>
+        </div>
+    </div>
+
+    <h1>3.Responsive Photo Gallery</h1>
+     <div class="photo-gallery">
+        <div class="photo photo-1">
+            <img src="beautiful-flowers-rose.webp" alt="Image 1">
+        </div>
+        <div class="photo photo-2">
+            <img src="agri one.jpg" alt="Image 2">
+        </div>
+        <div class="photo photo-3">
+            <img src="Avatar.jpg" alt="Image 3">
+        </div>
+        <div class="photo photo-4">
+            <img src="industrial.jpeg" alt="Image 4">
+        </div>
+        <div class="photo photo-5">
+            <img src="house.jpg" alt="Image 5">
+        </div>
+        <div class="photo photo-6">
+            <img src="girl.avif" alt="Image 6">
+        </div>
+    </div> 
+
+    <h1>4.Dashboard Layout</h1>
+      <div class="dashboard">
+        <div class="sidebar">
+            <div class="sidebar-menu">
+                <div class="menu-item">Home</div>
+                <div class="menu-item">Reports</div>
+                <div class="menu-item">Settings</div>
+            </div>
+        </div>
+        <div class="main-content">
+            <h2>Main Content</h2>
+            <div class="cards">
+                <div class="card">Card 1</div>
+                <div class="card">Card 2</div>
+                <div class="card">Card 3</div>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        &copy; 2025 Dashboard Inc.
+    </footer>
+
+
+
+  <h1>5.Admin Panel</h1>
+      <div class="admin-panel">
+        <nav class="nav">Navigation</nav>
+        <aside class="sidebar">Sidebar</aside>
+        <main class="content">
+            <div class="widget-grid">
+                <div class="widget">A</div>
+                <div class="widget">B</div>
+                <div class="widget">C</div>
+                <div class="widget">D</div>
+            </div>
+        </main>
+        <footer class="footer">@COPY2025|All Rights Reserved</footer>
+    </div>
+
+
+    <h1>6.E-Learning Layout</h1>
+     <div class="course-grid">
+        <div class="course">
+            <img src="Data_Science_Image.png" alt="Course 1">
+            <h2>Course 1: Introduction to HTML</h2>
+            <div class="progress-bar">
+                <div class="progress" style="width: 60%;"></div>
+            </div>
+            <p>60% Complete</p>
+        </div>
+        <div class="course">
+            <img src="full stack development.png" alt="Course 2">
+            <h2>Course 2: Introduction to CSS</h2>
+            <div class="progress-bar">
+                <div class="progress" style="width: 80%;"></div>
+            </div>
+            <p>80% Complete</p>
+        </div>
+        <div class="course">
+            <img src="java.png" alt="Course 3">
+            <h2>Course 3: Introduction to JavaScript</h2>
+            <div class="progress-bar">
+                <div class="progress" style="width: 40%;"></div>
+            </div>
+            <p>40% Complete</p>
+        </div>
+        <div class="course">
+            <img src="SEO.webp" alt="Course 4">
+            <h2>Course 4: Introduction to React</h2>
+            <div class="progress-bar">
+                <div class="progress" style="width: 90%;"></div>
+            </div>
+            <p>90% Complete</p>
+        </div>
+    </div>
+
+
+
+    <h1>7.Real Estate Listing Grid </h1>
+    <div class="listings-grid">
+        <div class="listing listing-large">
+            <img src="house.jpg" alt="Listing 1">
+            <h2>$500,000</h2>
+            <p>3 Bedrooms, 2 Bathrooms, 1500 sqft</p>
+        </div>
+        <div class="listing">
+            <img src="home2.jpg" alt="Listing 2">
+            <h2>$300,000</h2>
+            <p>2 Bedrooms, 1 Bathroom, 1000 sqft</p>
+        </div>
+        <div class="listing">
+            <img src="home3.png" alt="Listing 3">
+            <h2>$400,000</h2>
+            <p>3 Bedrooms, 2 Bathrooms, 1200 sqft</p>
+        </div>
+        <div class="listing listing-large">
+            <img src="home4.jpg" alt="Listing 4">
+            <h2>$600,000</h2>
+            <p>4 Bedrooms, 3 Bathrooms, 2000 sqft</p>
+        </div>
+        <div class="listing">
+            <img src="home5.jpeg" alt="Listing 5">
+            <h2>$250,000</h2>
+            <p>2 Bedrooms, 1 Bathroom, 800 sqft</p>
+        </div>
+        <div class="listing">
+            <img src="home6.jpeg" alt="Listing 6">
+            <h2>$350,000</h2>
+            <p>3 Bedrooms, 2 Bathrooms, 1100 sqft</p>
+        </div>
+    </div>
+
+    <h1>8.FAQ Section with Grid Layout </h1>
+     <div class="faq-section">
+        <div class="faq">
+            <h2 class="question">What is HTML?</h2>
+            <p class="answer">HTML stands for HyperText Markup Language.</p>
+        </div>
+        <div class="faq">
+            <h2 class="question">What is CSS?</h2>
+            <p class="answer">CSS stands for Cascading Style Sheets.</p>
+        </div>
+        <div class="faq">
+            <h2 class="question">What is JavaScript?</h2>
+            <p class="answer">JavaScript is a programming language.</p>
+        </div>
+        <div class="faq">
+            <h2 class="question">What is React?</h2>
+            <p class="answer">React is a JavaScript library.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

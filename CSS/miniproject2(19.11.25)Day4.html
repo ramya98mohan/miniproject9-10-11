@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project 2(Day 4)</title>
+</head>
+<style>
+  /*Task1*/
+  header {
+  background-color: #e28484;
+  padding: 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  color: #101010;
+}
+
+.main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.article {
+  margin-bottom: 40px;
+}
+
+.article-title {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+.article-meta {
+  font-size: 1rem;
+  color: #050505;
+  margin-bottom: 20px;
+}
+
+.article-content {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+/*Task2*/
+.containerthree {
+    border: 2px solid black;
+    background-color: aqua;
+    color: rgb(11, 11, 11);
+    padding: 1em;
+    text-align: center;
+  }
+  /*Task3*/
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #1018b7;
+  letter-spacing: 1px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: color 0.3s ease-in-out;
+}
+
+.nav-links a:hover {
+  color: #dd2222;
+}
+
+@media (max-width: 768px) {
+  .nav-links li {
+    display: block;
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+}
+/*Task4*/
+  .profile-card {
+  background: linear-gradient(to bottom right, #6a5acd, #4682b4);
+  padding: 20px;
+  border-radius: 10px;
+  color: #fff;
+  width: 400px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.tagline {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+.copyright {
+  font-size: 12px;
+  margin-bottom: 0;
+}
+/*Task 5*/
+.testimonial-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.testimonial-section h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.testimonial-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.testimonial-card {
+  background-color: #a01818;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-width: 300px;
+  flex: 1 1 calc(33.33% - 20px);
+}
+
+.quote {
+  font-size: 18px;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+.name {
+
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.position {
+  font-size: 14px;
+  color: #159b54;
+}
+
+@media (max-width: 768px) {
+  .testimonial-card {
+    flex: 1 1 calc(50% - 20px);
+  }
+}
+
+/*Task 6*/
+.cta-promo {
+  background: linear-gradient(to bottom, #4CAF50, #3e8e41);
+  padding: 4rem 2rem;
+  text-align: center;
+  color: #fff;
+}
+
+.cta-promo h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.cta-promo p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.cta-button {
+  background-color: #fff;
+  color: #4CAF50;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.cta-button:hover {
+  background-color: #ccc;
+}
+/*Task7*/
+.features-showcase {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.features-showcase h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.features-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.feature-box {
+  background-color: #3588e7;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-width: 300px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.feature-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.feature-box i {
+  color: #da232c;
+  margin-bottom: 10px;
+}
+.feature-box h3 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.feature-box p {
+  font-size: 14px;
+ color:#666;
+}
+/*Task8*/
+.faq-accordion {
+  padding: 40px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.faq-accordion h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  text-align: center;
+}
+
+.faq-item {
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.faq-item input[type="checkbox"] {
+  display: none;
+}
+
+.faq-item label {
+  display: block;
+  padding: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+}
+
+.faq-item label::after {
+  content: "\25B6";
+  position: absolute;
+  right: 10px;
+ top: 10px;
+  font-size: 18px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.faq-item input[type="checkbox"]:checked + label::after {
+  transform: rotate(90deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 10px;
+  transition: max-height 0.3s ease-in-out;
+}
+
+.faq-item input[type="checkbox"]:checked ~ .faq-answer {
+  max-height: 200px;
+  padding: 10px;
+}
+</style>
+<body>
+  <h1>1.Blog Page Typography</h1>
+   <header class="header">
+    <h1 class="title">Blog Page</h1>
+    <p class="subtitle">A collection of articles and stories</p>
+  </header>
+  <main class="main">
+    <article class="article">
+      <h2 class="article-title">Article Title</h2>
+      <p class="article-meta">Published on <time datetime="2022-01-01">January 1, 2022</time> by <a href="https://www.google.co.in/books/edition/Fiction_Short_Stories_in_English/ecZ9EQAAQBAJ?hl=en&gbpv=1"></a>                      
+      <p class="article-content">Fiction Short Stories in English Step into a world just slightly tilted from our own, where ordinary moments reveal extraordinary truths and silence often speaks louder than words. </p>
+    </article>
+    <article class="article">
+      <h2 class="article-title">Another Article Title</h2>
+      <p class="article-meta">Published on <time datetime="2022-01-15">January 15, 2022</time> by <a href="#">Jamie Lee</a></p>
+      <p class="article-content"> Each story is a door to somewhere unexpected—somewhere where time skips, lighthouses stand guard over fields instead of oceans, and the simplest encounters leave lasting marks on the soul.</p>
+    </article>
+  </main>
+
+  <h1>2.Portfolio Page</h1>
+  <div class="containerthree">
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Project</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="home">
+      <h1>Welcome to My Portfolio</h1>
+      <p>I am a web developer with a passion for building beautiful and functional websites.</p>
+      <button>Learn More</button>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Good Morning, First of all,thanl you for giving me this opportunity to introduce myself. My name is
+        G.Ramya.
+        I am from Salem. I did my graduation in M.com from Periyar University> </p>
+    </section>
+
+    <section id="project">
+      <h2> My Projects</h2>
+      <ul>
+        <li>
+          <h3>Project 1</h3>
+          <a href="task1.html" class="btn">View My Work</a>
+
+
+        </li>
+        <li>
+          <h3>Project 2</h3>
+          <a href="task2.html" class="btn">View My Work</a>
+
+        </li>
+        <li>
+          <h3>Project 1</h3>
+          <a href="task3.html" class="btn">View My Work</a>
+
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Get In Touch</h2>
+      <p>Hope you like my Portfolio.If you interested to work with me ,please contact me.Thank You</p>
+      <form>
+        <input type="text" placeholder="Name"><br>
+        <input type="email" placeholder="Email"><br>
+        <textarea placeholder="Message"></textarea><br>
+        <button>Send</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy;2025 My Portfolio</p>
+    </footer>
+  </div>
+
+
+  <h1>3.Navigation Bar</h1>
+   <nav class="navbar">
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+
+  <h1>4.Landing Page</h1>
+   <div class="profile-card">
+    <h1>John Doe</h1>
+    <p class="tagline">Web Developer | Designer | Innovator</p>
+    <div class="section about">
+      <h2>ABOUT ME</h2>
+      <p>I specialize in front-end and back-end development, crafting beautiful and functional web experiences. My passion is turning creative ideas into reality.</p>
+    </div>
+    <div class="section skills">
+      <h2>SKILLS</h2>
+      <p>HTML, CSS, JavaScript<br>
+      React, Node.js, Django<br>
+      UI/UX Design</p>
+    </div>
+    <div class="section contact">
+      <h2>CONTACT</h2>
+      <p>Email: johndoe@example.com<br>
+      LinkedIn: linkedin.com/in/johndoe</p>
+    </div>
+    <p class="copyright">&copy; 2025 John Doe. All Rights Reserved.</p>
+  </div>
+
+
+  <h1>5.Responsive Testimonial Section</h1>
+  <section class="testimonial-section">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonial-container">
+      <article class="testimonial-card">
+        <p class="quote">"This service has been a game-changer for my business. Highly recommend!"</p>
+        <p class="name">John Doe</p>
+        <p class="position">CEO, Example Inc.</p>
+      </article>
+      <article class="testimonial-card">
+        <p class="quote">"Excellent customer support and top-notch quality. Will definitely use again."</p>
+        <p class="name">Jane Smith</p>
+        <p class="position">Marketing Manager, ABC Corp.</p>
+      </article>
+      <article class="testimonial-card">
+        <p class="quote">"Fast, reliable, and professional. A pleasure to work with!"</p>
+        <p class="name">Bob Johnson</p>
+        <p class="position">Founder, XYZ Startups</p>
+      </article>
+    </div>
+  </section>
+
+
+  <h1>6. Call-to-Action (CTA) Section </h1>
+   <section class="cta-promo">
+    <h2>Unlock Your Potential</h2>
+    <p>Sign up now and get exclusive access to our premium features!</p>
+    <button class="cta-button">Get Started</button>
+  </section>
+
+
+
+
+
+    <h1>7.Feature Highlights Section</h1>
+    <section class="features-showcase">
+    <h2>Our Core Features</h2>
+    <div class="features-container">
+      <div class="feature-box">
+        <i class="fa-solid fa-lock fa-3x"></i>
+        <h3>Secure</h3>
+        <p>Our product is designed with security in mind, ensuring your data is protected.</p>
+      </div>
+      <div class="feature-box">
+        <i class="fa-solid fa-rocket fa-3x"></i>
+        <h3>Fast</h3>
+        <p>Experience lightning-fast performance and speed with our product.</p>
+      </div>
+      <div class="feature-box">
+        <i class="fa-solid fa-headset fa-3x"></i>
+        <h3>Support</h3>
+        <p>Our dedicated support team is available 24/7 to assist you.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <h1>8.FAQ Accordion</h1>
+  <section class="faq-accordion">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <input type="checkbox" id="faq-1">
+      <label for="faq-1">What is your return policy?</label>
+      <div class="faq-answer">
+        <p>Our return policy allows you to return items within 30 days of purchase.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <input type="checkbox" id="faq-2">
+      <label for="faq-2">How do I track my order?</label>
+      <div class="faq-answer">
+        <p>You can track your order by logging into your account and clicking on the "Orders" tab.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <input type="checkbox" id="faq-3">
+      <label for="faq-3">What payment methods do you accept?</label>
+      <div class="faq-answer">
+        <p>We accept credit cards, PayPal, and bank transfers.</p>
+      </div>
+    </div>
+  </section>
+
+
+</body>
+</html>

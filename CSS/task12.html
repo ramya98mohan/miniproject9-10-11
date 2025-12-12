@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 12</title>
+</head>
+<style>
+    /*Task1*/
+    .fade-text{
+        animation:fade 5s infinite;
+        border: 2px solid black;
+        background-color: aqua;
+        
+    }
+    @keyframes fade{
+        0%{
+            opacity:1;
+        }
+        50%{
+            opacity: 0.5;
+        }
+        100%{
+            opacity: 1;
+        }
+    }
+    /*Task2*/
+    .grow-button{
+        padding: 10px 20px;
+        font-size: 16px;
+        background-color: blueviolet;
+        color: white;
+        border: none;
+        cursor: pointer;
+        transition: transform 0.3s ease-in-out;
+    }
+    .grow-button:hover{
+        transform: scale(1.2);
+    }
+    /*Task3*/
+    .image{
+        filter: grayscale(0%);
+        transition:filter 0.5s ease;
+    }
+    .image:hover{
+        filter: grayscale(100%) ;
+    }
+    /*Task4*/
+    .nav-bar{
+        overflow: hidden;
+        background-color: blue;
+        width: 100;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .nav-bar a{
+        float: left;
+        display: block;
+        color: rgb(131, 100, 60);
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+        transition:background-color 0.3s,color 0.3s;
+
+    }
+    .nav-bar a:hover{
+        background-color: aqua;
+        color: black;
+    }
+    /*Task5*/
+    .fade-element {
+  opacity: 1; 
+  transition: opacity 0.5s ease-in-out; 
+  cursor: pointer; 
+}
+
+.fade-out {
+  opacity: 0; 
+}
+    /*Task6*/
+    .card-container{
+        position: relative;
+        transform-style: preserve-3d;
+        transition:transform 0.5s ease;
+        width: 300px;
+        height: 200px;
+        text-align: center;
+    }
+    .card-face{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+    }
+    .card-front{
+        background-color: lightblue;
+    }
+    .card-back{
+        background-color: lightcoral;
+        transform: rotateY(180deg);
+
+    }
+    .card-container:hover{
+        transform:rotateY(180deg);
+    }
+    /*Task7*/
+    .brightness filter {
+  transition: filter 0.3s ease; 
+}
+
+.brightness filter:hover {
+  filter: brightness(1.2);
+}
+
+    /*Task8*/
+    .rotate{
+        animation: rotate 2s linear infinite;
+
+    }
+    @keyframes rotate{
+        0%{
+            transform:rotate(0deg)
+        }
+        100%{
+            transform:rotate(360deg)
+        }
+    }
+    /*Task9*/
+    .smooth{
+    animation: fade-text;
+
+     }
+    @keyframe smooth{
+    .fade-text{
+        0%{0 invisible}
+        50%{1 visible}
+        100%{0 invisible}
+    }
+    }
+    /*Task10*/
+    .hover-container {
+    position: relative; 
+    width: 200px;
+    height: 100px;
+    background-color: #e22727;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    overflow: hidden; 
+}
+
+.hidden-text {
+    position: absolute; 
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #2083b1;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(100%); 
+    transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+}
+
+.hover-container:hover .hidden-text {
+    opacity: 1;
+    transform: translateY(0);
+}
+/*Task11*/
+.sepia-button{
+    padding: 10px 20px;
+    background-color: #e22727;
+    color: white;
+    cursor: pointer;
+    filter: sepia(100%);
+    transition: filter 0.5s ease;
+}
+.sepia-button:hover{
+    filter: none;
+}
+/*Task12*/
+.image container img{
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+.image container:hover img{
+    opacity: 1;
+}
+/*Task13*/
+.card-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 40px;
+    border: 2px solid black;
+}
+
+.card {
+    background-color: #22a06c;
+    border-radius: 8px; 
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+</style>
+<body>
+    <h1>1.Fading Text Effect</h1>
+    <p class="fade-text">This text will fade in.</p>
+
+    <h1>2.Animate a button to grow in size using transform: scale().</h1>
+    <button class="grow-button">Hover Me</button>
+
+    <h1>3.Apply a grayscale filter to an image on hover.  </h1>
+    <img src="dog.jpg" alt="dog" width="200px" class="image">
+
+    <h1>4.Create a navigation bar with a hover blur effect.  </h1>
+    <nav class="nav-bar">
+        <a href="#">Home</a><br>
+        <a href="#">About Us</a><br>
+        <a href="#">Contact</a>
+    </nav>
+
+    <h1>5.Fade out an element when clicked using opacity.  </h1>
+    <div id="myElement" class="fade-element">
+  Click me to fade out!
+</div>
+
+    <h1>6.Design a flipping card with smooth transition.</h1>
+    <div class="card-container">
+        <div class="card-face card-front">Hai</div>
+        <div class="card-face card-back">Bye</div>
+    </div>
+
+    <h1>7.Add a brightness filter to images on hover.</h1>
+    <img src="industrial.jpeg" alt="industry" width="200px" class="brightness filter">
+    
+
+    <h1>8.Use @keyframes to rotate an icon continuously.</h1>|
+    <img src="nature 2.jpg" alt="nature" width="200px" class="rotate">
+
+    <h1>9.Implement smooth fading text for a carousel.</h1>
+    <div class="smooth">
+        Welcome to Vetri Technology Solution
+    </div>
+
+    <h1>10.Create a hover effect where text slides in with opacity.</h1>
+<div class="hover-container">
+    Nature refers to the physical world and all living things,
+    <span class="hidden-text">
+        encompassing everything from the stars and planets to plants.
+    </span>
+</div>
+
+    <h1>11.Apply a sepia filter to a button when hovered.</h1>
+    <button class="sepia-button">Reset</button>
+
+    <h1>12.Use opacity to create a hidden image that fades in on hover.</h1>
+    <div class="image container">
+        <img src="tree.jpeg" width="200px">
+    </div>
+
+    <h1>13.Add a shadow filter to cards for a 3D effect. </h1>
+      <div class="card-container">
+        <div class="card card-1">
+            <h3>Card 1</h3>
+            <p>A simple card with a subtle shadow.</p>
+        </div>
+
+        <div class="card card-2">
+            <h3>Card 2</h3>
+            <p>A card with a more pronounced, "floating" shadow.</p>
+        </div>
+    </div>
+
+
+
+
+    
+</body>
+</html>

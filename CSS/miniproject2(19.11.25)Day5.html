@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project 2(Day 5)</title>
+</head>
+<style>
+    /*Task1*/
+    .nav {
+  background-color: #d85353;
+  padding: 1rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav a {
+  color: #030303;
+  text-decoration: none;
+  margin-right: 1rem;
+}
+
+section {
+  height: 100px;
+  padding: 5rem;
+}
+
+section h2 {
+  margin-top: 0;
+}
+/*Task2*/
+h2{
+    padding: 40px 20px;
+    font-size: 24px;
+    color: #c1baba;
+    
+}
+.get-started-btn{
+    background-color: #ff4500;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+/*Task 3*/
+.header {
+  background: linear-gradient(to bottom, #4CAF50, #2E7D32);
+  padding: 20px 10px;
+  text-align: center;
+  color: #fff;
+}
+
+.header h1 {
+  font-size: 36px;
+  margin: 0;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.main {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 10px;
+}
+
+.article {
+  background-color: #d712a3;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #4d10c7;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.article h2 {
+  font-size: 24px;
+  margin-top: 0;
+}
+
+.footer {
+  background-color: #333;
+  padding: 10px;
+  text-align: center;
+  color: #10ce50;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+.footer p {
+  margin: 0;
+}
+/*Task 4*/
+.headerone {
+  background-color: #ed5215; /* coral/orange shade */
+  padding: 20px;
+  color: #0d0c0c;
+}
+
+.header h1 {
+  font-size: 24px;
+  margin: 0 0 5px 0;
+}
+
+.header p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+}
+
+.blog-post {
+  background-color: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+.blog-post h3 {
+  font-size: 18px;
+  margin-top: 0;
+  color: #0d0c0c;
+}
+
+.blog-post p {
+  font-size: 14px;
+  color: #1d1212;
+}
+
+.footer {
+  background-color: #333;
+  padding: 10px;
+  text-align: center;
+  color: #f3eeee;
+  font-size: 12px;
+}
+
+/*Task 5
+.services-section {
+  background: linear-gradient(to bottom, #f7f7f7, #fff);
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.services-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.service-box {
+  background-color: #1f9fca;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.service-box:hover {
+  transform: scale(1.05);
+}*/
+
+/*Task 6*/
+.pricing-section {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #f1505e;
+  height: 60vh;
+}
+
+.pricing-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.pricing-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.pricing-plan {
+  background-color: #117ee4;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.pricing-plan:hover {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.pricing-plan h3 {
+  font-size: 18px;
+  margin-top: 0;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: bold;
+  text-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 10px;
+}
+
+.pricing-plan ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pricing-plan li {
+  margin-bottom: 10px;
+}
+
+.btn {
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.btn:hover {
+  background-color: #3e8e41;
+}
+
+@media (max-width: 768px) {
+  .pricing-grid {
+    flex-direction: column;
+  }
+  .pricing-plan {
+    margin-bottom: 20px;
+  }
+}
+/*Task 7*/
+.contact-section {
+  padding: 40px 20px;
+  text-align: center;
+  background-image: radial-gradient(#6e80d9, #ac3232);
+  height: 60vh;
+}
+
+.contact-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.contact-form-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ecec15;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input, .contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+.contact-form textarea {
+  height: 100px;
+  resize: none;
+}
+
+.btn {
+  background-color: #4CAF50;
+  color: #060606;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.btn:hover {
+  background-color: #3e8e41;
+}
+
+@media (max-width: 480px) {
+  .contact-form-container {
+    padding: 10px;
+  }
+}
+/*Task 8*/
+.newsletter-banner {
+  background-image: url('https://www.google.com/url?sa=i&url=https%3A%2F%2Fgecdesigns.com%2Fbackground-templates%2Ffree%2Fabstract-navy-red-background-design-sr17012401&psig=AOvVaw1yU6ZXHFpFgwHuwuff_h2y&ust=1764258133473000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCMDpnu6TkJEDFQAAAAAdAAAAABAE');
+  background-size: cover;
+  background-position: center;
+  padding: 40px 20px;
+  text-align: center;
+  color: #080808;
+  position: relative;
+}
+
+.overlay {
+  position: relative;
+  z-index: 1;
+}
+
+.overlay::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(210, 216, 49, 0.5);
+  z-index: -1;
+}
+
+.newsletter-banner h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.newsletter-banner p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.newsletter-form input {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 300px;
+}
+
+.newsletter-form input:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+.btn {
+  background-color: #4CAF50;
+  color: #090909;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.btn:hover {
+  background-color: #3e8e41;
+}
+
+@media (max-width: 768px) {
+  .newsletter-form {
+    flex-direction: column;
+  }
+  .newsletter-form input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+
+
+
+</style>
+<body>
+    <h1>1.Smooth Scroll Navigation</h1>
+    <nav class="nav">
+    <ul>
+      <li><a href="#section1">Section 1</a></li>
+      <li><a href="#section2">Section 2</a></li>
+      <li><a href="#section3">Section 3</a></li>
+    </ul>
+  </nav>
+  <section id="section1">
+    <h3>Section 1</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.</p>
+  </section>
+  <section id="section2">
+    <h3>Section 2</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.</p>
+  </section>
+  <section id="section3">
+    <h3>Section 3</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.</p>
+  </section>
+
+  <h1>2.Landing Page</h1>
+  <h4>Welcome to Our Websites</h4>
+  <button class="get-started-btn">Get Started</button>
+  <div class="vetri-logo">
+    <img src="vetri logo.jpg" width="200px">
+  </div>
+
+  <h1>3.Blog Layout</h1>
+  <header class="header">
+    <h1>Blog Title</h1>
+  </header>
+  <main class="main">
+    <article class="article">
+      <h2>Article 1</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.</p>
+    </article>
+    <article class="article">
+      <h2>Article 2</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.</p>
+    </article>
+    <article class="article">
+      <h2>Article 3</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.</p>
+    </article>
+  </main>
+  <footer class="footer">
+    <p>&copy; 2025 Blog Layout</p>
+  </footer>
+
+
+  <h1>4.Output</h1>
+   <header class="headerone">
+    <h1>My Blog</h1>
+    <p>Sharing Thoughts & Ideas</p>
+  </header>
+  <main class="main">
+    <div class="blog-post">
+      <h3>Blog Post 1</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque sit amet sagittis uma</p>
+    </div>
+    <div class="blog-post">
+      <h3>Blog Post 2</h3>
+      <p>Sed accumsan elit at orci suscipit, a malesuada odio fermentum. Ut ultricies magna sed lorem malesuada</p>
+    </div>
+  </main>
+  <footer class="footer">
+    <p>&copy; 2025 My Blog. All Rights Reserved</p>
+  </footer>
+
+ <!--<h1>5.Services Grid Layout</h1>
+  <section class="services-section">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+      <div class="service-box">
+        <h3>Service 1</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+      <div class="service-box">
+        <h3>Service 2</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+      <div class="service-box">
+        <h3>Service 3</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+      <div class="service-box">
+        <h3>Service 4</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+      <div class="service-box">
+        <h3>Service 5</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+      <div class="service-box">
+        <h3>Service 6</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+    </div>
+  </section>-->
+
+  <h1>6.Pricing Table Section</h1>
+   <section class="pricing-section">
+    <h2>Choose Your Plan</h2>
+    <div class="pricing-grid">
+      <div class="pricing-plan basic">
+        <h3>Basic</h3>
+        <p class="price">₹199/month</p>
+        <ul>
+          <li>1 User</li>
+          <li>1 Project</li>
+          <li>100MB Storage</li>
+        </ul>
+        <button class="btn">Get Started</button>
+      </div>
+      <div class="pricing-plan premium">
+        <h3>Premium</h3>
+        <p class="price">₹499/month</p>
+        <ul>
+          <li>5 Users</li>
+          <li>5 Projects</li>
+          <li>1GB Storage</li>
+        </ul>
+        <button class="btn">Get Started</button>
+      </div>
+      <div class="pricing-plan enterprise">
+        <h3>Enterprise</h3>
+        <p class="price">₹999/month</p>
+        <ul>
+          <li>Unlimited Users</li>
+          <li>Unlimited Projects</li>
+          <li>10GB Storage</li>
+        </ul>
+        <button class="btn">Get Started</button>
+      </div>
+    </div>
+  </section>
+
+  <h1>7. Contact Form Section</h1>
+  <section class="contact-section">
+    <h2>Get in Touch</h2>
+    <div class="contact-form-container">
+      <form class="contact-form">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+
+  <h1>8. Newsletter Signup Banner </h1>
+   <section class="newsletter-banner">
+    <div class="overlay">
+      <header>Stay Updated!</header>
+      <p>Subscribe to our newsletter for the latest updates and offers.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button class="btn">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+
+</body>
+</html>

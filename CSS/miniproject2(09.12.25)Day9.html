@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINIPROJECT2(DAY9)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    /*Task1*/
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .row {
+        margin: 0-15px;
+    }
+
+    .col-md-4,
+    .col-sm-6 {
+        padding: 15px;
+    }
+
+    .img-fluid {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+
+    @media(max-width:768px) {
+        .col-md-4 {
+            flex-basis: 50%;
+        }
+    }
+
+    @media(Max-width:480px) {
+        .col-md-4 {
+            flex: basis 100%;
+        }
+    }
+
+    /*Task2*/
+    .pricing-container {
+        width: 90%;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    h2 {
+        background-color: #222;
+        color: #fff;
+        padding: 20px;
+        font-size: 2rem;
+    }
+
+    .plans-wrapper {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin: 30px 0;
+    }
+
+    .plan {
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        width: 300px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .plan h2 {
+        background: #333;
+        color: #fff;
+        padding: 10px;
+        font-size: 1.5rem;
+    }
+
+    .price {
+        font-size: 1.25rem;
+        color: #4caf50;
+        margin: 15px 0;
+        font-weight: bold;
+    }
+
+    ul {
+        list-style: none;
+        margin: 20px 0;
+        text-align: left;
+    }
+
+    ul li {
+        margin: 10px 0;
+        font-size: 0.95rem;
+    }
+
+    button {
+        background: #4caf50;
+        color: #fff;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 1rem;
+    }
+
+    button:hover {
+        background: #45a049;
+    }
+
+    footer {
+        background: #222;
+        color: #fff;
+        padding: 10px;
+        font-size: 0.8rem;
+    }
+
+    /* Media Queries */
+    @media (max-width: 768px) {
+        .plans-wrapper {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .plan {
+            width: 80%;
+        }
+    }
+
+    @media (max-width: 480px) {
+        h1 {
+            font-size: 1.5rem;
+        }
+
+        .plan h2 {
+            font-size: 1.2rem;
+        }
+
+        .price {
+            font-size: 1rem;
+        }
+
+    }
+
+    /*Task3*/
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .gallery-item {
+        position: relative;
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    .caption {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background-color: rgba(0, 0, 0, 0.5);
+        color: #fff;
+        padding: 10px;
+        text-align: center;
+        font-size: 14px;
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
+
+    .gallery-item:hover .caption {
+        opacity: 1;
+    }
+
+    /*Task4*/
+    .dashboard {
+        display: flex;
+        height: 100vh;
+    }
+
+    .sidebar {
+        width: 250px;
+        background-color: #2c3e50;
+        color: #ecf0f1;
+        padding: 20px;
+    }
+
+    .sidebar ul {
+        list-style: none;
+    }
+
+    .sidebar ul li {
+        margin: 20px 0;
+    }
+
+    .sidebar a {
+        color: #ecf0f1;
+        text-decoration: none;
+        font-size: 16px;
+    }
+
+    .icon {
+        margin-right: 10px;
+    }
+
+    .main-content {
+        flex: 1;
+        background-color: #ecf0f1;
+        padding: 20px;
+    }
+
+    .main-content h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .main-content p {
+        margin-bottom: 20px;
+        color: #7f8c8d;
+    }
+
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .grid-item {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        text-align: center;
+    }
+
+    @media (max-width: 768px) {
+        .dashboard {
+            flex-direction: column;
+        }
+
+        .sidebar {
+            width: 100%;
+            padding: 10px;
+        }
+
+        .grid-container {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .grid-container {
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+
+        .main-content {
+            padding: 10px;
+        }
+    }
+
+    /*Task5*/
+    .magazine-grid {
+        display: grid;
+        grid-template-areas:
+            "header header"
+            "main sidebar"
+            "footer footer";
+        grid-template-columns: 2fr 1fr;
+        grid-column-gap: 20px;
+        grid-row-gap: 20px;
+        padding: 20px;
+    }
+
+    .header {
+        grid-area: header;
+        background-color: #333;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .main {
+        grid-area: main;
+        background-color: #f7f7f7;
+        padding: 20px;
+    }
+
+    .sidebar {
+        grid-area: sidebar;
+        background-color: #f2f2f2;
+        padding: 20px;
+    }
+
+    .footer {
+        grid-area: footer;
+        background-color: #333;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+    }
+
+    /* Media Queries */
+    @media (max-width: 768px) {
+        .magazine-grid {
+            grid-template-areas:
+                "header"
+                "main"
+                "sidebar"
+                "footer";
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .magazine-grid {
+            padding: 10px;
+        }
+
+        .header,
+        .main,
+        .sidebar,
+        .footer {
+            padding: 10px;
+        }
+    }
+
+    /*Task6*/
+    .team-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .team-member {
+        background-color: #f7f7f7;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s;
+    }
+
+    .team-member:hover {
+        transform: scale(1.05);
+    }
+
+    .team-member img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 10px 10px 0 0;
+    }
+
+    .team-member h2 {
+        font-size: 18px;
+        margin: 10px 0;
+    }
+
+    .team-member p {
+        font-size: 14px;
+        color: #666;
+    }
+
+    .social-icons {
+        margin-top: 10px;
+    }
+
+    .social-icons a {
+        margin: 0 5px;
+        color: #666;
+        text-decoration: none;
+    }
+
+    .social-icons a:hover {
+        color: #333;
+    }
+
+    /* Media Queries */
+    @media (max-width: 768px) {
+        .team-grid {
+            padding: 10px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .team-member {
+            padding: 10px;
+        }
+    }
+
+    /*Task7*/
+
+    .portfolio-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .project {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .project img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.3s;
+    }
+
+    .project:hover img {
+        transform: scale(1.1);
+    }
+
+    .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
+
+    .project:hover .overlay {
+        opacity: 1;
+    }
+
+    .overlay h2 {
+        color: #fff;
+        font-size: 24px;
+    }
+
+    /* Media Queries */
+    @media (max-width: 768px) {
+        .portfolio-grid {
+            padding: 10px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .portfolio-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    /*Task8*/
+    .product-feature-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .feature {
+        background-color: #f7f7f7;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+    }
+
+    .feature i {
+        font-size: 36px;
+        color: #4CAF50;
+        margin-bottom: 10px;
+    }
+
+    .feature h2 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .feature p {
+        font-size: 14px;
+        color: #666;
+    }
+
+    @media (max-width: 768px) {
+        .product-feature-grid {
+            padding: 10px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .feature {
+            padding: 10px;
+        }
+    }
+</style>
+
+<body>
+
+    <div class="container">
+        <h1 class="text-center mt-5">1.Photo Gallery</h1>
+        <div class="row">
+            <div class="col-md-4 col-sm-6">
+                <img src="teddy.jpg" class="img-fluid">
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <img src="nature 2.jpg" class="img-fluid">
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <img src="smart watch.webp" class="img-fluid">
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <img src="headphone.jpeg" class="img-fluid">
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <img src="agri one.jpg" class="img-fluid">
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <img src="industrial.jpeg" class="img-fluid">
+            </div>
+        </div>
+    </div>
+
+    <h1>2.Pricing Table</h1>
+    <div class="pricing-container">
+        <h2>Pricing Plans</h2>
+        <div class="plans-wrapper">
+            <div class="plan basic">
+                <h2>Basic</h2>
+                <p class="price">₹999/month</p>
+                <ul>
+                    <li>✔ 10GB Storage</li>
+                    <li>✔ Email Support</li>
+                    <li>✖ Custom Domain</li>
+                </ul>
+                <button>Choose Plan</button>
+            </div>
+            <div class="plan standard">
+                <h2>Standard</h2>
+                <p class="price">₹1999/month</p>
+                <ul>
+                    <li>✔ 50GB Storage</li>
+                    <li>✔ Priority Support</li>
+                    <li>✔ Custom Domain</li>
+                </ul>
+                <button>Choose Plan</button>
+            </div>
+            <div class="plan premium">
+                <h2>Premium</h2>
+                <p class="price">₹2999/month</p>
+                <ul>
+                    <li>✔ Unlimited Storage</li>
+                    <li>✔ 24/7 Support</li>
+                    <li>✔ Custom Domain & Analytics</li>
+                </ul>
+                <button>Choose Plan</button>
+            </div>
+        </div>
+        <footer>
+            <p>&copy; 2025 Pricing Table. All rights reserved.</p>
+        </footer>
+    </div>
+
+
+    <h1>3.Photo Gallery</h1>
+    <div class="gallery">
+        <div class="gallery-item">
+            <img src="analyitics.png" alt="Image 1">
+            <div class="caption">Image 1 Caption</div>
+        </div>
+        <div class="gallery-item">
+            <img src="color-wheel-1.jpg" alt="Image 2">
+            <div class="caption">Image 2 Caption</div>
+        </div>
+        <div class="gallery-item">
+            <img src="Data_Science_Image.png" alt="Image 3">
+            <div class="caption">Image 3 Caption</div>
+        </div>
+        <div class="gallery-item">
+            <img src="full stack development.png" alt="Image 4">
+            <div class="caption">Image 4 Caption</div>
+        </div>
+        <div class="gallery-item">
+            <img src="grapic design.webp" alt="Image 5">
+            <div class="caption">Image 5 Caption</div>
+        </div>
+        <div class="gallery-item">
+            <img src="SEO.webp" alt="Image 6">
+            <div class="caption">Image 6 Caption</div>
+        </div>
+    </div>
+
+    <h1>4.Dashboard</h1>
+    <div class="dashboard">
+        <div class="sidebar">
+            <ul>
+                <li><a href="#">Home</a>
+                <li><a href="#">Analytics</a></li>
+                <li><a href="#">Settings</a>
+                <li><a href="#"> Logout</a></li>
+            </ul>
+        </div>
+        <div class="main-content">
+            <h1>Welcome to the Dashboard</h1>
+            <p>This is a responsive dashboard layout using CSS Grid</p>
+            <div class="grid-container">
+                <div class="grid-item">
+                    <h3>📄 Sales Report</h3>
+                </div>
+                <div class="grid-item">
+                    <h3>📈 User Statistics</h3>
+                </div>
+                <div class="grid-item">
+                    <h3>💰 Revenue</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h1>5.Magazine Grid</h1>
+    <div class="magazine-grid">
+        <header class="header">The School Magazine, vol. 1 no. 1, 1 February 1916</header>
+        <main class="main">
+            <h1>Department of Education (NSW), Sydney 428.605/2</h1>
+            <p>In February 1916 the New South Wales Department of Education published the first issue of The School
+                Magazine – a monthly literary publication for primary school students. Launched during wartime, the
+                magazine’s intention was to give students regular access to short stories, poems, drawings, songs and
+                history lessons, at a time when many children did not have books of their own. Now in its 101st year,
+                the treasured School Magazine has longfeatured celebrated authors and illustrators, including Ruth Park
+                and May Gibbs.</p>
+        </main>
+        <aside class="sidebar">By Anna Corkhill, Curator, Research & Discovery</aside>
+        <footer class="footer">2025 All Rights Reversed</footer>
+    </div>
+
+    <h1>6.Team Grid</h1>
+    <div class="team-grid">
+        <div class="team-member">
+            <img src="person1.jpeg" alt="Team Member 1">
+            <h2>John Doe</h2>
+            <p>CEO & Founder</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <div class="team-member">
+            <img src="person2.jpeg" alt="Team Member 2">
+            <h2>Jane Doe</h2>
+            <p>Marketing Manager</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <div class="team-member">
+            <img src="person3.webp" alt="Team Member 3">
+            <h2>Bob Smith</h2>
+            <p>Software Engineer</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <div class="team-member">
+            <img src="person4.png" alt="Team Member 4">
+            <h2>Alice Johnson</h2>
+            <p>UX Designer</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <h1>7.Portfolio Grid</h1>
+        <div class="portfolio-grid">
+            <div class="project">
+                <a href="task1.html" alt="Project 1">Project 1</a>
+                <div class="overlay">
+                    <h2>Project 1</h2>
+                </div>
+            </div>
+            <div class="project">
+                <a href="task2.html" alt="Project 2">Project 2</a>
+
+                <div class="overlay">
+                    <h2>Project 2</h2>
+                </div>
+            </div>
+            <div class="project">
+                <a href="task3.html" alt="project 3">Project 3</a>
+                <div class="overlay">
+                    <h2>Project 3</h2>
+                </div>
+            </div>
+            <div class="project">
+                <a href="task4.html" alt="project 4">Project 4</a>
+                <div class="overlay">
+                    <h2>Project 4</h2>
+                </div>
+            </div>
+            <div class="project">
+                <a href="task5.html" alt="project 5">Project 5</a>
+                <div class="overlay">
+                    <h2>Project 5</h2>
+                </div>
+            </div>
+            <div class="project">
+                <a href="task6.html" alt="project6">Project 6</a>
+                <div class="overlay">
+                    <h2>Project 6</h2>
+                </div>
+            </div>
+        </div>
+
+        <h1>8.Product feature Grid</h1>
+        <div class="product-feature-grid">
+            <div class="feature">
+                <i class="fas fa-lock"></i>
+                <h2>Secure</h2>
+                <p>"Secure" as a product feature refers to the proactive integration of security practices, tools, and
+                    functionalities throughout a product's entire lifecycle (design, development, deployment, and
+                    maintenance). </p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-rocket"></i>
+                <h2>Fast</h2>
+                <p>"Fast" is increasingly considered a core product feature and a significant competitive advantage in
+                    modern product development. Speed can refer both to the performance of the product itself and the
+                    rapidity of feature delivery to the market.</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-cog"></i>
+                <h2>Customizable</h2>
+                <p>Customizable means that an item, service, or system can be modified or changed to suit an
+                    individual's specific needs, tastes, or requirements. </p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-headset"></i>
+                <h2>Support</h2>
+                <p>The term "support" has various meanings depending on the context, ranging from general encouragement
+                    to technical assistance, financial aid, or physical stability. </p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-shield-alt"></i>
+                <h2>Protected</h2>
+                <p>The term "protected" generally means to be kept safe from danger, harm, or loss. It is an adjective
+                    that describes the state of being defended or guarded. </p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-chart-line"></i>
+                <h2>Analytics</h2>
+                <p>Analytics is the process of examining raw data to find meaningful patterns, interpret them, and
+                    communicate insights to make better decisions, involving math, stats, and computer science to
+                    understand past behavior and predict future outcomes, crucial for businesses, marketing, and
+                    operations</p>
+            </div>
+        </div>
+
+
+
+
+
+
+
+</body>
+
+</html>

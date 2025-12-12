@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINI PROJECT (DAY3)</title>
+</head>
+<STYLE>
+  /*Task 1*/
+  .landing-page{
+    background-image: linear-gradient(to bottom,#333,#555);
+    background-size:cover;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+  }
+  .container{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+  p{
+    font-size: 18px;
+    margin-bottom: 40px;
+  }
+  button{
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+  }
+  button:hover{
+    background-color: #3e8e41;
+  }
+
+  /*Task 2*/
+  .containerone{
+    border: 2px solid black;
+
+  }
+  header{
+    background-color: #043217;
+    height: 10vh;
+    display: flex;
+    color: white;
+  }
+  header{
+    display: block;
+  }
+  main{
+    display: flex;
+    
+  
+  }
+  article{
+    max-width: 800px;
+    margin: 0 auto;
+    justify-content: left;
+    align-items: left;
+  
+
+  }
+  h1{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+  p{
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+  footer{
+  
+    height: 10vh;
+    display: flex;
+    display: center;
+  }
+  footer p{
+    font-size: 0.8rem;
+    margin: 0;
+    display: center;
+  }
+
+/*Task 3*/
+.product-card {
+  width: 80%;
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px 10px 0 0;
+}
+
+.product-card h2 {
+  font-size: 5vmin;
+  margin: 20px 0 10px 0;
+}
+
+.product-card .price {
+  font-size: 4vmin;
+  font-weight: bold;
+  color: #666;
+  margin: 0;
+}
+
+/*Task 4*/
+.profile-card {
+  width: 80%;
+  max-width: 600px;
+  background-color: #fff;
+  padding: 20px;
+  border: 2px solid #06305a;
+}
+
+.header {
+  background-color: #05284a;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.header p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.section {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.section h2 {
+  margin-top: 0;
+  }
+.skills {
+  background-color: #f0f0ff;
+}
+
+.footer {
+  background-color: #052e56;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+}
+
+.footer h2 {
+  margin-top: 0;
+}
+
+/*Task 5*/
+.contact {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f56868;
+  padding: 20px;
+}
+
+.contact h2 {
+  margin-bottom: 20px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+}
+
+form {
+  width: 60%;
+  margin-right: 20px;
+}
+
+label {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  display: block;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #0b0b0b;
+}
+
+button[type="submit"] {
+  background-color: #333;
+  color: #0e0e0e;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.form-instruction {
+  font-size: 0.8em;
+  color: #0c0c0c;
+}
+
+.contact-info {
+  width: 30%;
+}
+
+.contact-info h3 {
+  margin-top: 0;
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+  }
+  form {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+  .contact-info {
+    width: 100%;
+  }
+}
+/*Task 6*/
+.pricing {
+  padding: 20px;
+  text-align: center;
+}
+
+.pricing-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.pricing-box {
+  width: 30%;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.pricing-box h3 {
+  margin-top: 0;
+}
+
+.price {
+  font-size: 5vmin;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.price span {
+  font-size: 1rem;
+  color: #666;
+}
+
+.pricing-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pricing-box li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .pricing-container {
+    flex-direction: column;
+  }
+  .pricing-box {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
+/*Task 7*/
+.image-gallery {
+  padding: 40px 20px;
+}
+
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  height: 40vh;
+}
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease-in-out;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.1);
+  filter: brightness(0.8);
+}
+
+.gallery-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1em;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-size: 1rem;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 00.3s ease-in-out;
+}
+
+.gallery-item:hover .gallery-caption {
+  opacity: 1;
+}
+@media (max-width: 768px) {
+  .gallery-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/*Task 8*/
+.newsletter-banner {
+  width: 100vw;
+  background-color: #0066cc;
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.banner-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 2.5vmin;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1.5vmin;
+  margin-bottom: 20px;
+}
+
+form {
+  width: 80%;
+  margin: 0 auto;
+}
+
+input[type="email"] {
+  width: 60%;
+  padding: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px 0 0 5px;
+}
+
+button[type="submit"] {
+  width: 20%;
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: #444;
+}
+
+@media (max-width: 768px) {
+  form {
+    width: 100%;
+  }
+  input[type="email"] {
+    width: 70%;
+  }
+  button[type="submit"] {
+    width: 30%;
+  }
+}
+@media (max-width: 480px) {
+  input[type="email"] {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+}
+</STYLE>
+<body>
+  <h1>1. Full-Screen Landing Page</h1>
+  <section class="landing-page">
+    <div class="container">
+      <h1>Welcome to Our Website</h1>
+      <p>VTS is the No.1 Software Training Institute in Tamilnadu – Based out of Tenkasi & Tirunelveli providing Best Live IT Training in Low Price.</p>
+      <button>Learn more</button>
+    </div>
+    </section>
+
+    <h1>2.Responsive Blog Layout</h1>
+    <div class="containerone">
+    <header>
+     My Tech Blog
+    </header>
+    <main>
+      <article>
+        <h1>How Technology is Changing the World</h1>
+        <p>By John Doe-Feb 2025</p>
+        <p>lifestyle blogs, photography blogs, company blogs, ecommerce brand blogs, travel blogs, food blogs, fitness blogs, personal blogs, and more.</p>
+        <p>Some blogs are made with general-purpose website builders like Squarespace and Wix, some use CMSs like WordPress, and some have preferred specialty blogging platforms like Ghost.</p>
+      </article>
+    </main>
+    <footer>
+      <p>&copy;2025 My Tech All Right Reserved</p>
+    </footer>
+    </div>
+
+
+    <h1>3.Product Card</h1>
+     <div class="product-card">
+    <img src="teddy.jpg" alt="Product Image" width="200px">
+    <h2>Product Title</h2>
+    <p class="price">$99.99</p>
+  </div>
+
+  <h1>4.OutPut</h1>
+       <div class="profile-card">
+    <div class="header">
+      <h1>John Doe</h1>
+      <p>Web Developer | Designer | Freelancer</p>
+    </div>
+    <div class="section about-me">
+      <h2>About Me</h2>
+      <p>I am a passionate web developer specializing in front-end and back-end technologies.</p>
+    </div>
+    <div class="section skills">
+      <h2>Skills</h2>
+      <p>HTML, CSS, JavaScript<br>React, Node.js, Django<br>UI/UX Design</p>
+    </div>
+    <div class="section projects">
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>A sleek and modern portfolio to showcase my work.</p>
+      </div>
+      <div class="project">
+        <h3>E-commerce App</h3>
+        <p>An online store with cart functionality and payment integration.</p>
+      </div>
+    </div>
+    <div class="footer">
+      <h2>Contact</h2>
+      <p>Email: john@example.com</p>
+    </div>
+  </div>
+
+     <h1>5.Responsive Contact Us Section</h1>
+   <section class="contact">
+    <h2>Get in Touch</h2>
+    <div class="contact-container">
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name"><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email"><br>
+        <label for="message">Message:</label>
+        <textarea id="message" placeholder="Enter your message"></textarea><br>
+        <button type="submit">Send Message</button><br>
+        <p class="form-instruction">We'll get back to you within 24 hours.</p>
+      </form>
+      <div class="contact-info">
+        <h3>Contact Information</h3>
+        <p>Email: support@example.com</p>
+        <p>Phone: +1234567890</p>
+        <p>Address: 123 Main St, Anytown, USA</p>
+      </div>
+    </div>
+  </section>
+
+
+  <h1>6.Pricing Table Layout</h1>
+   <section class="pricing">
+    <h2>Pricing Plans</h2>
+    <div class="pricing-container">
+      <div class="pricing-box basic">
+        <h3>Basic</h3>
+        <p class="price">$10<span>/month</span></p>
+        <ul>
+          <li>1 User</li>
+          <li>1 Project</li>
+          <li>100MB Storage</li>
+        </ul>
+        <button>Sign Up</button>
+      </div>
+      <div class="pricing-box pro">
+        <h3>Pro</h3>
+        <p class="price">$20<span>/month</span></p>
+        <ul>
+          <li>5 Users</li>
+          <li>5 Projects</li>
+          <li>1GB Storage</li>
+        </ul>
+        <button>Sign Up</button>
+      </div>
+      <div class="pricing-box premium">
+        <h3>Premium</h3>
+        <p class="price">$50<span>/month</span></p>
+        <ul>
+          <li>10 Users</li>
+          <li>10 Projects</li>
+          <li>5GB Storage</li>
+        </ul>
+        <button>Sign Up</button>
+      </div>
+    </div>
+  </section>
+
+  <h1>7.Responsive Image Galary</h1>
+  <section class="image-gallery">
+    <div class="gallery-container">
+      <div class="gallery-item">
+        <img src="dog.jpg"  alt="Image 1" width="100px" >                           
+        <div class="gallery-caption">Image 1 </div>
+      </div>
+      <div class="gallery-item">
+        <img src="teddy.jpg" alt="Image 2" width="100px">
+        <div class="gallery-caption">Image 2 </div>
+      </div>
+      <div class="gallery-item">
+        <img src="nature 2.jpg" alt="Image 3" width="100px">                                       
+        <div class="gallery-caption">Image 3</div>
+      </div>
+      <div class="gallery-item">
+        <img src="industrial.jpeg" alt="Image 4" width="100px">
+        <div class="gallery-caption">Image 4 </div>
+      </div>
+      <div class="gallery-item">
+        <img src="toy 1.webp" alt="Image 5" width="100px">                                      
+        <div class="gallery-caption">Image 5 </div>
+      </div>
+      <div class="gallery-item">
+        <img src="agri.jpg" alt="Image 6" width="100px">
+        <div class="gallery-caption">Image 6 </div>
+      </div>
+    </div>
+  </section>
+
+  <h1>8.Newsletter Subscription Banner</h1>
+  <section class="newsletter-banner">
+    <div class="banner-container">
+      <h2>Stay updated with our newsletter!</h2>
+      <p>Subscribe to receive the latest news and updates.</p>
+      <form>
+        <input type="email" placeholder="Enter your email address">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+
+
+
+
+</body>
+</html>

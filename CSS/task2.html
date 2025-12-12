@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2</title>
+    <style>
+        section{
+            background-color: lightblue;
+        }
+        header{
+            color: #20bd5f;
+        }
+        nav{
+            background-color: rgb(151, 57, 17);
+        }
+        div{
+            background-color: rgba(9, 75, 53, 0.5);
+        }
+        .one{
+            background: linear-gradient(to right, #ab0516,#ffffff);
+        }
+        .vibrant-button{
+            background-color: hsl(450, 80%, 50%)
+        }
+        footer{
+            background-image: radial-gradient(circle,#333,#000);
+            color: aliceblue;
+        }
+        .emphasized-aside{
+            background-image: conic-gradient(from 0deg at 50% 50%,red,yellow,green,blue,red);
+            color: antiquewhite;
+        }
+        .gradient-box{
+            background: linear-gradient(to right,rgba(0,105,143,0.5),rgba(255,255,255,0.5));
+        }
+        .unorder li{
+            list-style-type: disc;
+            color: hsl(280, 66%, 32%);
+            margin-bottom: 5px;
+            padding: 8px;
+            background-color: hsl(88, 46%, 61%);
+        }
+        .order{
+            list-style-type: decimal;
+            color: hsl(268, 84%, 22%);
+            margin-top: 8px;
+            padding: 5px;
+            background-color:hsl(30, 36%, 47%) ;
+        }
+        .dot{
+            color: #ab0516;
+        }
+        .colon{
+            color: #0000FF;
+        }
+        .blue{
+            color: #20bd5f;
+        }
+        .radial-gradient-div{
+            background-image: radial-gradient(circle at center,rgb(255,0,0)0%,rgb(0,255,0)50%,rgb(0,0,255)100%);
+        }
+        .conic-gradient{
+            background-image: conic-gradient(from 0deg,red,yellow,green,blue,red);
+            background-size: auto;
+            color: white;
+            cursor: pointer;
+            position: relative;
+            transition: background-position 0.8s each-in-out;
+
+
+        }
+        .conic-gradient:hover{
+            background-position: 100%,0%;
+        }
+        h2{
+            color: palevioletred;
+        }
+        article{
+            background-color: #ac274b;
+        }
+        pastel-div{
+            background-color: rgb(204,229,255);
+        }
+        img{
+            border: 10px solid rgba(17, 2, 2, 0.5);
+        }
+        .link one {
+            color: hsl(20,90%,50%);
+        }
+        .two{
+            color: hsl(120, 90%,50%)
+        }
+        .three{
+            color: hsl(61, 82%, 39%);
+        }
+        main{
+            background-image: linear-gradient(to bottom,#67106d,#4f6c47,#9a0e0e,#7d9a16);
+            background-size: 100% 400%;
+            animation: moveGradient 15s ease infinite;
+        }
+        .card{
+            color: #ffffff;
+            background-image: radial-gradient(circle at center,#95316d 0%, #190c42 80%);
+        }
+    </style>
+</head>
+<body>
+    <h1>1.Apply a named color</h1>
+    <section>
+        <h2>About Us</h2>
+        <p>Welcome to our website. We are a company dedicated to providing high-quality products and excellent customer service.</p>
+    </section>
+    <h1>2.Hexadecimal color</h1>
+    <header>
+        <h1>My Website Title</h1>
+    </header>
+    <h1>3.Add RGB color using nav sec</h1>
+    <nav>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </nav>
+    <h1>4.Add RGBA color using div tag</h1>
+    <div>
+        <p>Welcome to VTS</p>
+    </div>
+    <h1>5.Use HSL</h1>
+    <button class="vibrant-button">Click Me</button>
+    <h1>6.Add a Linear gradient</h1>
+    <header class="one">
+        <p>Friendship is a valuable bond built on mutual trust, respect, and understanding, where individuals offer support, comfort, and joy. True friends celebrate successes, provide strength during hardships, and accept one another for who they are without pretense.</p>
+    </header>
+    <h1>7.Radial Background</h1>
+    <footer>
+        <p>&copy;2025 Your Company</p>
+    </footer>
+    <h1>8.Conic gradient</h1>
+    <aside class="emphasized-aside">
+        Have a nice day.
+    </aside>
+    <h1>9.Semi-transparent linear gradient</h1>
+    <div class="gradient-box">
+        <h2>Software Development Life Cycle</h2>
+    </div>
+    <h1>10.Use HSL to style a list</h1>
+    <h2>Unordered List</h2>
+    <ul class="unorder">
+        <li>number one</li>
+        <li>number two</li>
+        <li>number three</li>
+        <li>number four</li>
+        <li>number five</li>
+    </ul>
+    <h2>Ordered List</h2>
+    <ol class="order">
+        <li>One</li>
+        <li>Two</li>
+        <li>Three</li>
+        <li>Four</li>
+        <li>Five</li>
+    </ol>
+    <h1>11.Hexadecimal color</h1>
+    <h2 class="dot">Universal Selector</h2>
+    <h2 class="colon">Type Selector</h2>
+    <h2 class="blue">Class Selector</h2>
+    <h1>12.Style a div tag with RGB color</h1>
+    <div class="radial-gradient-div">The heading uses the text-align, text-transform, and color properties. The paragraph is indented, aligned, and the space between characters is specified.</div>
+    <h1>13.Conic Gradient</h1>
+    <button class="conic-gradient">Hover Me</button>
+    <h1>14.Style the text</h1>
+    <h2>Styling Web Pages: </h2>
+    <p>CSS controls the visual appearance of HTML elements, including aspects like colors, fonts, sizes, spacing, layout, and positioning.</p>
+    <h2>Separation of Concerns: </h2>
+    <p>It promotes the separation of content (HTML) from presentation (CSS), making web development more organized, maintainable, and efficient.</p>
+    <h2>Consistent Styling: </h2>
+    <p>CSS allows for the application of consistent styles across multiple web pages through external stylesheets, ensuring a uniform look and feel.</p>
+    
+<h1>15.Hexadecimal color to articles</h1>
+<article>
+   <h2> Economic and business impact:</h2>
+   <p>Technological innovation is a key driver of economic growth.
+Integrating emerging technologies like AI, IoT, and big data can transform business models and provide a competitive edge.
+Information technology is now considered as critical as traditional infrastructure, fostering job creation and economic prosperity.</p>
+
+</article>
+<h1>16.Soft pastel background</h1>
+<div class="pastel-div">
+Integrating emerging technologies like AI, IoT, and big data can transform business models and provide a competitive edge.
+</div>
+<h1>17.Transparent border</h1>
+<img src="tree.jpeg" alt="A Tree" width="100" >
+<h1>18.Unique hue-saturation</h1>
+<a href="#" class="link one">Home</a><br>
+<a href="#" class="two">About Us</a><br>
+<a href="#" class="three">Contact Us</a>
+<h1>19.Linear gradient background</h1>
+<main>
+    <div class="content">
+    <h2>My Awesome Website</h2>
+    <p>This background is subtly animated</p>
+    </div>
+</main>
+
+<h1>20.Radial gradient</h1>
+<div class="card">
+    <h2>Highlighted Card</h2>
+    <p>This is an element with a radial gradient background</p>
+</div>
+
+</body>
+</html>

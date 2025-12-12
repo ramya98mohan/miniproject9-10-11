@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINIPROJECT2(DAY8)</title>
+</head>
+<style>
+    /*Task1*/
+   .card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    border-radius: 5px;
+    width: 500px;
+    padding: 20px;
+    background-color: burlywood;
+  }
+
+  .card:hover {
+    box-shadow: 0 8px 16px 0 rgba(122, 14, 14, 0.2);
+  }
+
+  .container {
+    padding: 2px 16px;
+  }
+  /*Task2*/
+.features {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+  }
+
+  .feature {
+    background-color: #0e8abe;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .feature {
+    margin-top: 0;
+  }
+/*Task3*/
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  flex-basis: 250px;
+  background-color: #f7f7f7;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.card h2 {
+  margin-top: 10px;
+}
+
+.card p {
+  margin-bottom: 20px;
+}
+
+.card button {
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card:nth-child(2) {
+  align-self: flex-start;
+}
+
+.card:nth-child(3) {
+  align-self: flex-end;
+}
+/*Task4*/
+.banner{
+    display: flex;
+    background-color: cadetblue;
+}
+h2{
+    text-align: center;
+}
+.products {
+
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+  }
+
+  .product {
+    background-color: #ebe6a1;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .product {
+    margin-top: 0;
+    }
+    /*Task5*/
+.pricing-table {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+}
+
+.plan {
+  flex-grow: 1;
+  background-color: #f7f7f7;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.plan:hover {
+  transform: scale(1.05);
+}
+
+.plan.pro {
+  flex-grow: 2;
+  background: linear-gradient(to bottom, #4CAF50, #8BC34A);
+  color: #fff;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.plan h2 {
+  margin-top: 0;
+}
+
+.plan ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.plan li {
+  margin-bottom: 10px;
+}
+
+.plan button {
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.plan.pro button {
+  background-color: #fff;
+  color: #4CAF50;
+}
+/*Task6*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #971414;
+  color: #fff;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #13661e;
+}
+
+.nav-button {
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .nav-button {
+    margin-top: 20px;
+  }
+}
+/*Task7*/
+.contact-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 20px;
+  gap: 20px;
+}
+
+.contact-form {
+  flex-basis: 50%;
+  background-color:rgb(226, 142, 142);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-form input, .contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact-info {
+  flex-basis: 30%;
+  background-color: #f7f7f7;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info h2 {
+  margin-top: 0;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .contact-section {
+    flex-direction: column;
+  }
+  .contact-form, .contact-info {
+    flex-basis: 100%;
+  }
+}
+
+/*Task8*/
+.newsletter-banner {
+  background: linear-gradient(to right, #cc569b, #5e0335);
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  max-width: 800px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.container h2 {
+  color: #fff;
+  margin: 0;
+}
+
+.container form {
+  display: flex;
+  gap: 10px;
+}
+
+.container input {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  width: 250px;
+}
+
+.container button {
+  background-color: #fff;
+  color: #4CAF50;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .container form {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .container input {
+    width: 100%;
+  }
+}
+
+</style>
+<body>
+    <h1>1. Card Layout</h1>
+
+  <div class="card">
+    <img src="web development.png" alt="Image" width="200px">
+    <div class="container">
+      <h4><b>Jhon Smith</b></h4>
+      <p>Web Developer</p>
+    </div>
+  </div>
+
+  <h1>2. Feature Section  </h1>
+ <div class="area">
+      <h2>Our Feature</h2>
+    </div>
+  </header>
+  <main>
+    <section class="features">
+      <div class="feature">
+        <img src="feature1.png" width="100px">
+        <h3>Fast Performance</h3>
+        <p>Experience lighting-fast load times.</p>
+      </div>
+      <div class="feature">
+        <img src="feature2.jpg" width="100px">
+        <h3>Secure Platform</h3>
+        <p>Enhanced security to protect your data</p>
+      </div>
+      <div class="feature">
+        <img src="feature3.png" width="100px">
+        <h3>Easy Integration</h3>
+        <p>seamless integration with your tools.</p>
+      </div>
+    </section>
+  </main>
+
+  <h1>3.Responsive Card Layout</h1>
+  <div class="card-container">
+  <div class="card">
+    <img src="full stack development.png" alt="Image 1">
+    <h2>Card 1</h2>
+    <p>India’s First Low Priced Live Python FullStack Development Python FullStack Development Training & Internship.</p>
+    <button>Learn More</button>
+  </div>
+  <div class="card">
+    <img src="java.png" alt="Image 2">
+    <h2>Card 2</h2>
+    <p>India’s First Low Priced Live AI Java FullStack Development Python FullStack Development Training & Internship.</p>
+    <button>Learn More</button>
+  </div>
+  <div class="card">
+    <img src="analyitics.png" alt="Image 3">
+    <h2>Card 3</h2>
+    <p>India’s First Low Priced Live AI Java FullStack Development Python FullStack Development Training & Internship.</p>
+    <button>Learn More</button>
+  </div>
+  <div class="card">
+    <img src="Data_Science_Image.png" alt="Image 4">
+    <h2>Card 4</h2>
+    <p></p>India’s First Low Priced Live AI Java FullStack Development Python FullStack Development Training & Internship.
+    <button>Learn More</button>
+  </div>
+</div>
+
+<h1>4.Responsive Product</h1>
+<div class="banner">
+      <h2>Our Products</h2>
+  <main>
+    <section class="products">
+      <div class="product">
+        <img src="headphone.jpeg" width="100px">
+        <h3>Featured Headphone</h3>
+        <p>High quality sound with noise cancellation</p>
+        <p>$199</p>
+      </div>
+      <div class="product">
+        <img src="earbuds.webp" width="100px">
+        <h3>EarBuds</h3>
+        <p>Compact and Powerful Sound</p>
+        <p>$799</p>
+      </div>
+      <div class="product">
+        <img src="smart watch.webp" width="100px">
+        <h3>Smart Watch</h3>
+        <p>Track fitness and notification</p>
+        <p>$1999</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<h1>5.Pricing Table Layout</h1>
+<div class="pricing-table">
+  <div class="plan basic">
+    <h2>Basic</h2>
+    <p>$9.99/month</p>
+    <ul>
+      <li>1 User</li>
+      <li>1 Project</li>
+      <li>100 MB Storage</li>
+    </ul>
+    <button>Sign Up</button>
+  </div>
+  <div class="plan pro">
+    <h2>Pro</h2>
+    <p>$19.99/month</p>
+    <ul>
+      <li>5 Users</li>
+      <li>5 Projects</li>
+      <li>1 GB Storage</li>
+    </ul>
+    <button>Sign Up</button>
+  </div>
+  <div class="plan premium">
+    <h2>Premium</h2>
+    <p>$29.99/month</p>
+    <ul>
+      <li>10 Users</li>
+      <li>10 Projects</li>
+      <li>5 GB Storage</li>
+    </ul>
+    <button>Sign Up</button>
+  </div>
+</div>
+
+<h1>6.Flexbox Navigation Bar</h1>
+<nav class="navbar">
+  <div class="logo">Logo</div>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  <button class="nav-button">Sign Up</button>
+</nav>
+
+<h1>7.Flexbox Contact Section</h1>
+<div class="contact-section">
+  <div class="contact-form">
+    <h2>Get in Touch</h2>
+    <form>
+      <input type="text" placeholder="Name">
+      <input type="email" placeholder="Email">
+      <textarea placeholder="Message"></textarea>
+      <button>Send Message</button>
+    </form>
+  </div>
+  <div class="contact-info">
+    <h2>Contact Info</h2>
+    <p>Phone: 123-456-7890</p>
+    <p>Email: example@example.com</p>
+    <p>Address: 123 Main St, Anytown, USA</p>
+  </div>
+</div>
+
+<h1> 8.Newsletter Signup Banner </h1>
+<section class="newsletter-banner">
+  <div class="container">
+    <h2>Subscribe to our newsletter</h2>
+    <form>
+      <input type="email" placeholder="Enter your email">
+      <button>Subscribe</button>
+    </form>
+  </div>
+</section>
+
+
+</body>
+</html>

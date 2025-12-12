@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 10</title>
+</head>
+<style>
+    /*task 1*/
+.grid{
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 80px 80px 80px;
+    gap: 5px;
+}
+.box{
+    background: blueviolet;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/*task 2*/
+.grid one{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.box1{
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/*task 3*/
+.grid two {
+     display: grid;
+     grid-template-rows: 100px 200px auto; 
+     gap: 10px; 
+     border: 2px solid #333;
+     width: 50%;
+     margin: 20px auto;
+ }
+ .box2 {
+     background-color: rgb(21, 89, 30);
+     border: 1px solid rgb(44, 117, 95);
+     padding: 10px;
+     text-align: center;
+     justify-content: center;
+ }
+ /*task 4*/
+ .grid three{
+    display: grid;
+    row-gap: 10px;
+    column-gap: 20px;
+ }
+ .gap{
+    background: palevioletred;
+    border: 1px solid black;
+    text-align: center;
+    justify-content: center;
+}
+/*task 5*/
+.container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+}
+.one {
+  background-color: #ffd8a8;
+  border: 2px solid #ffa94d;
+  padding: 1em;
+  text-align: center;
+  width: 500px;
+}
+/*task 6*/
+.container one {
+  display: grid;
+  gap: 20px; 
+  padding: 20px;
+}
+.container one{
+  grid-template-columns: repeat(3, 1fr);
+}
+@media (max-width: 768px) {
+  .container one {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .container one {
+    grid-template-columns: 1fr;
+  }
+}
+
+.item {
+  background-color: #583ad3;
+  border: 1px solid #d35959;
+  padding: 20px;
+  text-align: center;
+}
+/*task 7*/
+.container two{
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 80px 80px 80px;
+    gap: 5px;
+    border: 3px solid black;
+}
+.six{
+    background: #12ab66;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid black;
+}
+/*task 8*/
+ .gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 200px);  
+  gap: 15px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+/*task 9*/
+.container three {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
+}
+.units{
+  display: grid;
+  border: 2px solid black;
+}
+/*task 10*/
+.grid-container{
+   width: 25%;
+}
+.grid-header{
+  grid-template-rows: 80px 120px 80px;
+  border: 2px solid black;
+  height: 5vh;
+  background-color: lightsalmon;
+}
+.grid-content{
+  grid-template-rows: 100px 100px 100px;
+  border: 2px solid black;
+  height: 20vh;
+  background-color: #583ad3;
+}
+.grid-footer{
+  grid-template-rows: 80px 80px 80px;
+  border: 3px solid black;
+  height: 30vh;
+  background-color: #ffa94d;
+}
+/*task 11*/
+.container four{
+  display: grid;
+  border: 3px solid black;
+  height: 50vh;
+
+}
+.gallery{
+   width: 100%;
+  height: 50vh;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+.gallery:hover{
+  transform: scale(1.05);
+}
+/*task 12*/
+.grid-container five {
+  display: grid;
+  gap: 10px; 
+  padding: 10px;
+  min-height: 100vh; 
+  background-color: #9b2727;
+}
+
+.queries {
+  background-color: #4CAF50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 5px;
+}
+/*task 13*/
+.grid-container six {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 2px; 
+  background-color: #ccc; 
+  padding: 1px;
+}
+
+.combaine {
+  background-color: #fff;
+  padding: 10px;
+  text-align: center;
+  border: 2px solid black 
+}
+/*task 14*/
+/*task 15*/
+.span{
+display: grid;
+grid-template-columns: 100px 100px 100px 100px;
+grid-template-rows: 80px 80px 80px;
+gap: 2px;
+}
+.grid-column{
+  background: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  grid-column:1/span 2;
+}
+/*task 16*/
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  grid-template-rows: repeat(2, 100px); 
+  gap: 10px; 
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.grid-item {
+  background-color: lightblue;
+  border: 1px solid steelblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.item-3 {
+  grid-row: 1 / span 2; 
+  background-color: rgb(171, 49, 49);
+}
+/* task 17*/
+.containerseven {
+  display: grid;
+  grid-template-areas:
+    "header header header"
+    "nav    main   aside ";
+  grid-template-rows: auto 1fr; 
+  grid-template-columns: 100px 1fr 100px; 
+  height: 30vh; 
+}
+
+.header {
+  grid-area: header;
+  background-color: #da3e52;
+  color: rgb(19, 174, 32);
+  padding: 20px;
+  text-align: center;
+}
+.nav {
+  grid-area: nav;
+  background-color: #513eb9;
+  padding: 10px;
+}
+
+.main {
+  grid-area: main;
+  background-color: #a1b123;
+  padding: 10px;
+}
+
+.aside {
+  grid-area: aside;
+  background-color: #b21860;
+  padding: 10px;
+}
+/*task 18*/
+.grid-containereight {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  grid-template-columns: 200px 1fr;
+  min-height: 40vh; 
+}
+
+.header{
+  grid-column: 1 / span 2;
+  grid-row: 1;
+  background-color: lightblue;
+  padding: 1rem;
+}
+
+.sidebar{
+  grid-column: 1;
+  grid-row: 2;
+  background-color: lightcoral;
+  padding: 1rem;
+}
+
+.main-content{
+  grid-column: 2;
+  grid-row: 2;
+  background-color: lightgreen;
+  padding: 1rem;
+}
+
+.footer{
+  grid-column: 1 / span 2;
+  grid-row: 3;
+  background-color: lightgray;
+  padding: 1rem;
+}
+/*task 19*/
+ .grid-containernine {
+            display: grid;
+            grid-template-columns: 100px 100px 100px;
+            gap: 15px; 
+            background-color: #f0f0f0;
+            padding: 15px;
+        }
+
+        .grid-item gap {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 20px;
+        }
+/*task 20*/
+.main-grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    background-color: #bb3636;
+    height: 25vh;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+/*task 21*/
+.grid-containerten {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 20px; 
+  height: 200px; 
+  border: 1px solid blue;
+}
+
+.grid-item text {
+  border: 1px solid green;
+}
+
+.flex-content {
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  height: 100%; 
+  background-color: rgb(61, 199, 143);
+}
+
+.flex-content p {
+  margin: 0; 
+}
+
+/*task 22*/
+.gallery-container {
+    display: grid;
+    /* Default for mobile (1 column) */
+    grid-template-columns: 1fr; 
+    gap: 15px; /* Space between items */
+    padding: 10px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+@media (min-width: 600px) {
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+    .item-5 {
+        grid-column: span 2;
+    }
+}
+@media (min-width: 900px) {
+    .gallery-container {
+        grid-template-columns: repeat(3, 1fr); 
+    }
+    .item-2 {
+        grid-column: span 2;
+    }
+}
+/*task 23*/
+
+.dashboard-container {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: auto 1fr auto;
+    height: 100vh; 
+    max-width: 1200px;
+    margin: 0 auto; 
+}
+header two, aside two, main two, footer two {
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.header two {
+    grid-area: header;
+    background-color: #007bff;
+    color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar two {
+    grid-area: sidebar;
+    background-color: #fff;
+    border-right: 1px solid #ddd;
+    overflow-y: auto;
+}
+
+.sidebar two ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidebar two li a {
+    display: block;
+    padding: 10px 0;
+    color: #333;
+    text-decoration: none;
+    border-bottom: 1px solid #eee;
+}
+
+.sidebar two li a:hover {
+    color: #007bff;
+}
+
+.main-content two {
+    grid-area: main;
+    background-color: #f9f9f9;
+    display: flex; 
+    gap: 20px; 
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.column two {
+    flex: 1; 
+    background: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.footer two {
+    grid-area: footer;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+@media (max-width: 768px) {
+    .dashboard-container {
+        
+        grid-template-areas:
+            "header"
+            "sidebar"
+            "main"
+            "footer";
+        grid-template-columns: 1fr; 
+    }
+
+    .main-content two {
+        flex-direction: column; 
+    }
+
+    .sidebar two {
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+    }
+}
+/*task 24*/
+.grid-container eleven{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem; 
+  padding: 1rem;
+}
+
+.grid-item three{
+  background-color: #ffd8a8;
+  border: 2px solid #ffa94d;
+  padding: 1em;
+  text-align: center;
+}
+/*task 25*/
+.grid-container fourteen {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 equal-width columns */
+            grid-template-rows: repeat(3, 100px); /* 3 rows with 100px height */
+            gap: 10px; /* Space between grid items */
+            width: 100%;
+            margin: 50px auto;
+            border: 1px solid #ccc;
+            padding: 10px;
+        }
+
+        .grid-item four {
+            background-color: lightblue;
+            border: 1px solid steelblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2em;
+        }
+
+        .spanning-item four {
+            grid-column: 1 / span 2; /* Starts at column 1, spans 2 columns */
+            grid-row: 1 / span 2;    /* Starts at row 1, spans 2 rows */
+            background-color: lightcoral;
+            color: white;
+            font-weight: bold;
+        }
+/*task 26*/
+.grid-container fifteen {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 20px; 
+  border: 2px solid black;
+}
+
+.item {
+  background-color: #557571;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+@media only screen and (max-width: 768px) {
+  .grid-container fifteen{
+    grid-template-columns: 1fr;
+  }
+}
+
+</style>
+<body>
+    <h1>1.Create a grid-container with display: grid.</h1>
+    <div class="grid">
+        <div class="box">hai</div>
+        <div class="box">hello</div>
+        <div class="box">good morning</div>
+    </div>
+
+    <h1>2.Define three equal-width columns using grid-template- columns: repeat(3, 1fr).</h1>
+    <div class="grid one">
+        <div class="box1">A</div>
+        <div class="box1">B</div>
+        <div class="box1">C</div>
+    </div>
+
+    <h1>3.Create a grid with fixed row heights using grid-template-rows: 100px 200px auto.</h1>
+    <div class="grid two">
+        <div class="box2">1</div>
+        <div class="box2">2</div>
+        <div class="box2">3</div>
+    </div>
+
+    <h1>4.Add spacing between grid items using gap: 10px.</h1>
+    <div class="grid three">
+        <div class="gap">Item 1</div>
+        <div class="gap">Item 2</div>
+        <div class="gap">Item 3</div>
+    </div>
+
+    <h1>5.Use rid-template-columns to create a layout with one wide column and two narrow columns (2fr 1fr 1fr).</h1>
+    <div class="container">
+       <div class="one">Column 1 </div>
+       <div class="one">Column 2 </div>
+       <div class="one">Column 3 </div>
+    </div>
+
+    <h1>6.Add a responsive layout using media queries to adjust the number of columns.</h1>
+    <div class="container one">
+  <div class="item">Item 1</div>
+  <div class="item">Item 2</div>
+  <div class="item">Item 3</div>
+  <div class="item">Item 4</div>
+  <div class="item">Item 5</div>
+  <div class="item">Item 6</div>
+</div>
+
+    <h1>7.Build a grid of six cards with a uniform layout.</h1>
+    <div class="container two">
+        <div class="six">A</div>
+        <div class="six">B</div>
+        <div class="six">C</div>
+        <div class="six">D</div>
+        <div class="six">E</div>
+        <div class="six">G</div>
+    </div>
+
+    <h1>8.Create a photo gallery using grid-template-rows and grid- template-columns.</h1>
+     <div class="gallery">
+    <img src="agri one.jpg" alt="Agri">
+    <img src="agri.jpg" alt="Agri">
+    <img src="industrial.jpeg" alt="Industry">
+    <img src="industry.jpg" alt="Industrial">
+    <img src="nature 2.jpg" alt="Nature">
+    <img src="nature one.jpg" alt="Nature one">
+  </div>
+
+  <h1>9.Adjust grid column sizes dynamically using fr units.</h1>
+  <div class="container three">
+    <div class="units">item 1</div>
+    <div class="units">item 2</div>
+    <div class="units">item 3</div>
+    <div class="units">item 4</div>
+  </div>
+
+  <h1>10.Apply different row heights for header, content, and footer using grid-templaterows.</h1>
+  <div class="grid-container">
+  <header class="grid-header">
+      Welcome to VTS
+  </header>
+  <main class="grid-content">
+      India's 01st IT Training Institute which Provides 100% Placement Assurance.
+  </main>
+  <footer class="grid-footer">
+      Developed & Maintained by VETRI IT Systems Private Limited.
+  </footer>
+</div>
+ 
+   <h1>11.Add a hover effect to grid items in a gallery.</h1>
+   <div class="container four">
+   <img class="gallery" src="dog.jpg" alt="tree">
+   </div>
+
+   <h1>12.Use media queries to adjust a grid layout for mobile, tablet, and desktop views.</h1>
+   <div class="grid-container five">
+  <header class="queries ">Header</header>
+  <nav class="queries">Menu</nav>
+  <main class="queries">Main Content</main>
+  <footer class="queries">Footer</footer>
+</div>
+
+   <h1>13.Combine gap and border for visually separated grid items.</h1>
+   <div class="grid-container six">
+  <div class="combine">1</div>
+  <div class="combine"> 2</div>
+  <div class="combine"> 3</div>
+  <div class="combine"> 4</div>
+</div>
+
+   <h1>15.Make one item span 2 columns using grid-column.</h1>
+   <div class="span">
+    <div class="grid-column">1</div>
+    <div class="grid-column">2</div>
+    <div class="grid-column">3</div>
+    <div class="grid-column">4</div>
+   </div>
+
+   <h1>16.Create a grid where one item spans 2 rows using grid-row.</h1>
+<div class="grid-container seven">
+  <div class="grid-item item-1">Item 1</div>
+  <div class="grid-item item-2">Item 2</div>
+  <div class="grid-item item-3">Item 3 (Spans 2 Rows)</div>
+  <div class="grid-item item-4">Item 4</div>
+  <div class="grid-item item-5">Item 5</div>
+  <div class="grid-item item-6">Item 6</div>
+</div>
+
+  <h1>17.Use grid-area to position a header across the top of a grid layout.</h1>
+  <div class="containerseven">
+  <header class="header">
+    <h1>My Website Header</h1>
+  </header>
+  <nav class="nav">Navigation</nav>
+  <main class="main">Main Content</main>
+  <aside class="aside">Sidebar</aside>
+</div>
+
+     <h1>18.Build a basic layout with a sidebar, main content, and footer using grid-column and grid-row.</h1>
+     <div class="grid-containereight">
+  <header class="header one">Welcome to VTS</header>
+  <aside class="sidebar one">India's 01st IT Training Institute which Provides 100% Placement Assurance.</aside>
+  <main class="main-content one">Join the leading IT institute in Surandai, offering Expert Trainers in a Low Price Training Programs!!!</main>
+  <footer class="footer one"> Developed & Maintained by VETRI IT Systems Private Limited.</footer>
+</div>
+
+     <h1>19.Add a gap between grid items using the gap property.</h1>
+      <div class="grid-containernine">
+        <div class="grid-item gap">1</div>
+        <div class="grid-item gap">2</div>
+        <div class="grid-item gap">3</div>
+        <div class="grid-item gap">4</div>
+        <div class="grid-item gap">5</div>
+        <div class="grid-item gap">6</div>
+    </div>
+
+    <h1>20.Create a nested grid inside a grid item for a card layout.</h1>
+    <div class="main-grid-container">
+    <div class="card">
+        <h3>Card 1 Title</h3>
+        <p>This is a regular card item.</p>
+    </div>
+  
+  <h1>21.Combine Grid and Flexbox by aligning text in a grid item using Flexbox.</h1>
+    <div class="grid-containerten">
+  <div class="grid-item text">
+    <div class="flex-content">
+      <p>Aligned text content</p>
+    </div>
+  </div>
+  <div class="grid-item text">
+    <div class="flex-content">
+      <p>More aligned content</p>
+    </div>
+  </div>
+</div>
+
+
+   <h1>22.Create a responsive grid layout for a gallery with items spanning different columns based on screen size.</h1>
+    <div class="gallery-container">
+    <div class="gallery-item item-1">Item 1</div>
+    <div class="gallery-item item-2">Item 2 </div>
+    <div class="gallery-item item-3">Item 3 </div>
+    <div class="gallery-item item-4">Item 4</div>
+    <div class="gallery-item item-5">Item 5 </div>
+    <div class="gallery-item item-6">Item 6 </div>
+</div>
+
+<h1>23.Build a two-column dashboard layout with a header, sidebar, and footer.</h1>
+
+    <div class="dashboard-container">
+        <header class="header two">
+            <h1>THE NUTRI JAR</h1>
+            <p>Welcome to THE NUTRI JAR</p>
+        </header>
+        <aside class="sidebar two">
+            <h2>Navigation</h2>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Reports</a></li>
+                <li><a href="#">Users</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </aside>
+        <main class="main-content two">
+            <h2>Main Content Area</h2>
+            <div class="column">
+                <h3>Column One</h3>
+                <p>We at The Nutri Jar make the super fresh, natural and home made food products everyday.</p>
+                <p>We purchase the raw materials for the preparation only after you place the order with us.</p>
+            </div>
+            <div class="column">
+                <h3>Column Two</h3>
+                <p>I know the concern of a parent when it comes to food and health of the baby so Utmost care is taken in the preparation because this is the same food which my baby also eats.</p>
+                <p> Never in my dream I think of giving foods which contain sugar, preservatives artificial flavors and colors to my baby nor to other babies.</p>
+            </div>
+        </main>
+        <footer class="footer two">
+            <p>© 2025, The Nutri Jar Powered by Shopify Refund policy Privacy policy Terms of service</p>
+        </footer>
+    </div>
+  
+      <h1>24.Use grid-template-columns: repeat() for a responsive layout.</h1>
+      <div class="grid-container eleven">
+  <div class="grid-item three">Item 1</div>
+  <div class="grid-item three">Item 2</div>
+  <div class="grid-item three">Item 3</div>
+  <div class="grid-item three">Item 4</div>
+  <div class="grid-item three">Item 5</div>
+  <div class="grid-item three">Item 6</div>
+</div>
+
+<h1>25.Create a feature grid where one feature spans multiple rows and columns.</h1>
+ <div class="grid-container fourteen">
+        <div class="grid-item four spanning-item">Spanning Feature</div>
+        <div class="grid-item four">Item 2</div>
+        <div class="grid-item four">Item 3</div>
+        <div class="grid-item four">Item 4</div>
+        <div class="grid-item four">Item 5</div>
+        <div class="grid-item four">Item 6</div>
+        <div class="grid-item four">Item 7</div>
+        <div class="grid-item four">Item 8</div>
+    </div>
+
+    <h1>26.Adjust a grid layout with media queries to stack items on smaller screens. </h1>
+   <div class="grid-container fifteen">
+  <div class="item one five">Item 1</div>
+  <div class="item two five">Item 2</div>
+  <div class="item three five">Item 3</div>
+  <div class="item four five">Item 4</div>
+</div>
+
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+
+        
+        h3{
+            color: blue;
+            font-size: 24px;
+        }
+
+
+        
+        .highlight{
+            background-color: yellow; 
+        }
+        #cta{
+            background-color: green;
+            color: white;
+        }
+        a{
+            color: purple;
+        }
+        div p{
+            color:red;
+        }
+        .one ul>li{
+            color: blue;
+            list-style-type: square;
+            font-weight: bold;
+        }
+        h1+p.three{
+            font-style: italic;
+        }
+        a:hover{
+            color:darkblue;
+        }
+        ul.place li:nth-child(odd) {
+            background-color:purple;
+        }  
+        h2.title::before{
+            content:"*";
+        }
+        h2.completed::after{
+            content: "Done";
+        }
+        
+
+.external{
+    background-color: chartreuse;
+}

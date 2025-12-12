@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Project 2 (Day 6)</title>
+</head>
+<style>
+  /*Task1*/
+  .card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    border-radius: 5px;
+    width: 50%;
+  }
+
+  .card:hover {
+    box-shadow: 0 8px 16px 0 rgba(122, 14, 14, 0.2);
+  }
+
+  .container {
+    padding: 2px 16px;
+  }
+
+  /*Task2*/
+  header {
+    background-color: #e17115;
+    /* Orange banner */
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .banner {
+    max-width: 800px;
+    margin: auto;
+  }
+
+  main {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .about {
+    text-align: center;
+  }
+
+  .about img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+  }
+
+  footer {
+    background-color: #000;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    clear: both;
+  }
+
+  /*Task 3*/
+  .blog-post {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #2b047b;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .blog-post h2 {
+    margin-top: 0;
+  }
+
+  .one {
+    background-color: #1fa5e3;
+    padding: 10px;
+    text-align: center;
+    clear: both;
+  }
+
+  /*Task 4*/
+  header {
+    background-color: #4CAF50;
+    /* Green banner */
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .banner {
+    max-width: 800px;
+    margin: auto;
+  }
+
+  .services {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+  }
+
+  .service {
+    background-color: #0e8abe;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .service h3 {
+    margin-top: 0;
+  }
+
+  .two {
+    background-color: #000;
+  }
+
+  /*Task 5*/
+  .testimonial-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .testimonial-card {
+    background-color: #f7f7f7;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    width: calc(33.33% - 20px);
+  }
+
+  .testimonial-card p {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .testimonial-card h4 {
+    font-size: 14px;
+    color: #666;
+  }
+
+  /*Task 6*/
+  .team-members {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px;
+  }
+
+  .team-member {
+    background-color: #e069ca;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: calc(25% - 20px);
+    text-align: center;
+  }
+
+  .team-member img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+
+  .team-member h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+  }
+
+  .team-member p {
+    font-size: 14px;
+    color: #666;
+  }
+
+  /*Task 7*/
+  .about-us {
+    padding: 20px;
+  }
+
+  .about-header {
+    background: linear-gradient(to right, #4CAF50, #8BC34A);
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+  }
+
+  .about-header h2 {
+    margin: 0;
+  }
+
+  .about-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px;
+  }
+
+  .about-text {
+    width: 50%;
+    padding: 20px;
+  }
+
+  .about-image {
+
+    padding: 20px;
+  }
+
+  .about-image img {
+
+    height: auto;
+    border-radius: 10px;
+  }
+
+  button {
+    background-color: #2b047b;
+    color: #f7f7f7;
+  }
+
+  button:hover {
+    cursor: pointer;
+    background-color: #2b047b;
+  }
+
+  /*Task 8*/
+  .feature-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .feature-table th {
+    background-color: aquamarine;
+  }
+
+  .feature-table td {
+    text-align: center;
+  }
+
+  .feature-table tr:nth-child(even) {
+    background-color: #e069ca;
+  }
+
+  .feature-table tr:hover {
+    background-color: #724cbc;
+  }
+</style>
+
+<body>
+  <h1>1. Simple Card Layout</h1>
+
+  <div class="card">
+    <img src="house.jpg" alt="Image" width="200px">
+    <div class="container">
+      <h4><b>John Doe</b></h4>
+      <p>Architect & Engineer</p>
+    </div>
+  </div>
+
+  <h1>2. Landing Page Section </h1>
+  <header>
+    <div class="banner">
+      <h1>Welcome to Our Landing Page</h1>
+      <p>Discover amazing features and services.</p>
+    </div>
+  </header>
+  <main>
+    <section class="about">
+      <img src="logo.jpg" alt="Vetri Technology Solutions Logo">
+      <h2>Why Choose Us?</h2>
+      <p>Brief description of the company's services.</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Vetri Technology Solutions. All rights reserved.</p>
+  </footer>
+
+  <h1>3.Blog Post Layout</h1>
+  <div class="blog-post">
+    <h2>Blog Post Title</h2>
+    <p>This is the content of the blog post.</p>
+  </div>
+
+  <div class="blog-post">
+    <h2>Another Blog Post Title</h2>
+    <p>This is the content of another blog post.</p>
+  </div>
+
+  <footer class="one">
+    <p>&copy; 2025 Your Blog Name</p>
+  </footer>
+
+  <h1>4.Services Page</h1>
+  <header>
+    <div class="banner">
+      <h2>Our Services</h2>
+    </div>
+  </header>
+  <main>
+    <section class="services">
+      <div class="service">
+        <img src="web development.png" width="100px">
+        <h3>Web Development</h3>
+        <p>We build modern and responsive websites tailored to your needs.</p>
+      </div>
+      <div class="service">
+        <img src="grapic design.webp" width="100px">
+        <h3>Graphic Design</h3>
+        <p>Our design team creates stunning graphics to bring your vision to life.</p>
+      </div>
+      <div class="service">
+        <img src="SEO.webp" width="100px">
+        <h3>SEO Optimization</h3>
+        <p>Boost your online presence with our expert SEO optimization services.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="two">
+    <p>&copy; 2025 Vetri Technology Solutions. All rights reserved</p>
+  </footer>
+
+  <h1>5.Testimonial Section</h1>
+  <div class="testimonial-section">
+    <div class="testimonial-card">
+      <p>"This product is amazing! It's changed the way I work."</p>
+      <h4>John Doe, CEO of ABC Company</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>"The service was excellent. I highly recommend it."</p>
+      <h4>Jane Smith, Marketing Manager at XYZ Inc.</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>"The best decision I ever made was investing in this product."</p>
+      <h4>Bob Johnson, Entrepreneur</h4>
+        
+    </div>
+  </div>
+
+  <h1>6.Team Members Grid</h1>
+  <div class="team-members">
+    <div class="team-member">
+      <img src="person3.webp" alt="John Doe">
+      <h3>John Doe</h3>
+      <p>CEO & Founder</p>
+    </div>
+    <div class="team-member">
+      <img src="person1.jpeg" alt="Jane Smith">
+      <h3>Jane Smith</h3>
+      <p>Marketing Manager</p>
+    </div>
+    <div class="team-member">
+      <img src="person2.jpeg" alt="Bob Johnson">
+      <h3>Bob Johnson</h3>
+      <p>Software Engineer</p>
+    </div>
+    <div class="team-member">
+      <img src="person4.png" alt="Alice Brown">
+      <h3>Alice Brown</h3>
+      <p>UX Designer</p>
+        
+    </div>
+  </div>
+
+  <h1>7.About Us Section</h1>
+  <div class="about-us">
+    <header class="about-header">
+      <h2>About Us</h2>
+    </header>
+    <div class="about-content">
+      <div class="about-text">
+        <p>Our consulting agency provides consulting, ideas, and resources for people working to create social change.
+          We bring the right people together to challenge established thinking and drive transformation. We Work with
+          our clints to build the capabilities that enable organizations to achieve sustainable advantage.</p>
+        <button type="Learn More">Learn More</button>
+      </div>
+      <div class="about-image">
+        <img src="us.jpg" alt="About Us" width="200px">
+      </div>
+        
+    </div>
+  </div>
+
+  <h1>8.Feature Comparison Table</h1>
+  <table class="feature-table" border="2">
+    <thead>
+      <tr>
+        <th>Feature</th>
+        <th>Product A</th>
+        <th>Product B</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Price</td>
+        <td>$10/month</td>
+        <td>$20/month</td>
+      </tr>
+      <tr>
+        <td>Storage</td>
+        <td>1 GB</td>
+        <td>5 GB</td>
+      </tr>
+      <tr>
+        <td>Support</td>
+        <td>Email Support</td>
+        <td>Phone and Email Support</td>
+      </tr>
+      <tr>
+        <td>Security</td>
+        <td>Basic</td>
+        <td>Advanced</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+</body>
+
+</html>

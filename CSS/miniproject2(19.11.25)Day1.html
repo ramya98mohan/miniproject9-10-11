@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINI PROJECT 2</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<style>
+    /*Task1*/
+    .internal {
+        background-color: blue;
+    }
+
+    /*Task2*/
+    .style {
+        border-collapse: collapse;
+        width: 100%;
+    }
+
+    .style th {
+        background-color: #333;
+        color: #fff;
+        padding: 10px;
+        text-align: left;
+    }
+
+    .style td {
+        border-bottom: 1px solid #e1d5d5;
+        padding: 10px;
+    }
+
+    .style tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .style td:first-child {
+        color: red;
+    }
+
+    /*Task3*/
+    .containertwo {
+        border: 2px solid black;
+        background-color: lightcoral;
+        font-family: Arial, Helvetica, sans-serif;
+        width: 800px;
+        margin: 20px;
+    }
+
+    .box {
+        border-radius: 10px;
+        padding: 10px;
+        margin-bottom: 10px;
+    }
+
+    .one {
+        border: 1px solid #ffcccc;
+        background-color: #fff;
+    }
+
+    .two {
+        border: 1px solid black;
+        background-color: #fff;
+    }
+
+    .three {
+        border: 1px solid black;
+        background-color: #fff;
+    }
+
+    /*Task4*/
+    .containerthree {
+        background-color: #2f4f7f;
+        padding: 10px;
+        border-radius: 0px;
+        display: inline-block;
+    }
+
+    .containerthree ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .containerthree li {
+        margin-bottom: 10px;
+    }
+
+    .containerthree a {
+        color: #e1d5d5;
+        text-decoration: none;
+        font-size: 16px;
+    }
+
+    .containerthree a.external {
+        color: red;
+    }
+
+    .containerthree a:hover {
+        color: red;
+
+    }
+
+    /*Task 5*/
+    .comparison-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .comparison-table tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .comparison-table tr:nth-child(odd) {
+        background-color: #fff;
+    }
+
+    .comparison-table .highlight {
+        background-color: #dff0d8;
+        border: 2px solid #3e8e41;
+    }
+
+    @media(max-width:768px) {
+        .comparison-table {
+            display: block;
+        }
+
+        .comparison-table thead {
+            display: none;
+        }
+
+        .comparison-table tr {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .comparison-table td {
+            display: block;
+            text-align: left;
+        }
+
+        .comparison-table td:before {
+            content: attr(data-label);
+            font-weight: bold;
+            display: block;
+        }
+    }
+
+    /*Task 6*/
+
+    .containerfive {
+        background: rgba(255, 255, 255, 0.18);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        border-radius: 16px;
+        width: 100%;
+        max-width: 900px;
+        display: flex;
+        overflow: hidden;
+        flex-wrap: wrap;
+    }
+
+
+    .form-section {
+        width: 50%;
+        padding: 40px 35px;
+        color: rgb(30, 28, 28);
+        min-width: 300px;
+    }
+
+    .form-section h2 {
+        margin-bottom: 5px;
+        font-size: 28px;
+        font-weight: 600;
+    }
+
+    .form-section p {
+        margin-bottom: 25px;
+        opacity: 0.8;
+    }
+
+
+    .input-box {
+        position: relative;
+        margin-bottom: 25px;
+    }
+
+    .input-box input {
+        width: 100%;
+        padding: 12px 10px;
+        border: none;
+        outline: none;
+        border-bottom: 2px solid rgba(28, 27, 27, 0.5);
+        background: transparent;
+        color: rgb(10, 10, 10);
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    .input-box label {
+        position: absolute;
+        top: 12px;
+        left: 10px;
+        color: rgba(9, 2, 2, 0.6);
+        pointer-events: none;
+        transition: 0.3s;
+    }
+
+
+    .input-box input:focus,
+    .input-box input:valid {
+        border-color: #0e0d0d;
+    }
+
+    .input-box input:focus+label,
+    .input-box input:valid+label {
+        top: -10px;
+        left: 5px;
+        font-size: 12px;
+        color: #0f0e0e;
+    }
+
+
+    .btn {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        outline: none;
+        background: #fff;
+        color: #2575fc;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-top: 10px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #a20f0f;
+    }
+
+    @media (max-width: 768px) {
+        .form-section {
+            width: 100%;
+            text-align: center;
+        }
+    }
+
+    /*Task 7*/
+    .pricing-section {
+        text-align: center;
+    }
+
+    .pricing-container {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+
+    .card {
+        padding: 30px;
+        border-radius: 12px;
+        color: #fff;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 12px 22px rgba(0, 0, 0, 0.2);
+    }
+
+    .card h2 {
+        margin: 0 0 15px;
+        font-size: 28px;
+    }
+
+    .price {
+        font-size: 32px;
+        margin: 15px 0;
+        font-weight: bold;
+    }
+
+    .card ul {
+        list-style: none;
+        padding: 0;
+        margin: 20px 0 30px;
+    }
+
+    .card ul li {
+        margin-bottom: 10px;
+    }
+
+    .card button {
+        background: #fff;
+        border: none;
+        padding: 12px 18px;
+        font-size: 16px;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+
+    .basic {
+        background: #6c63ff;
+    }
+
+    .featured {
+        background: #ff6f61;
+    }
+
+    .premium {
+        background: #2db992;
+    }
+
+    /*Task 8*/
+    body {
+        font-family: Arial, sans-serif;
+        background: #fafafa;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .title {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+
+    @media (min-width: 600px) {
+        .gallery {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+
+    @media (min-width: 900px) {
+        .gallery {
+            grid-template-columns: repeat(4, 1fr);
+        }
+    }
+
+    .item {
+        overflow: hidden;
+        border-radius: 8px;
+    }
+
+    .item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+
+        transition: transform .4s ease, filter .4s ease;
+    }
+
+
+    .item:hover img {
+        transform: scale(1.08);
+        filter: grayscale(60%);
+    }
+</style>
+
+<body>
+    <h1>1.Button Styles Showcase</h1>
+    <h2>Inline CSS for button</h2>
+    <button type="submit" style="background-color: red;">Submit</button>
+    <h2>internal CSS for button</h2>
+    <button type="reset" class="internal">Reset</button>
+    <h2>External CSS for button</h2>
+    <button type="button" class="external">Button</button>
+
+    <h1>2.create a salary table</h1>
+    <div class="containerone">
+        <table class="style" border="2">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Salary</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>101</td>
+                    <td>Alice Johnson</td>
+                    <td>Marketing</td>
+                    <td>$60,000</td>
+                </tr>
+                <tr>
+                    <td>102</td>
+                    <td>Bob Smith</td>
+                    <td>IT</td>
+                    <td>$75,000</td>
+                </tr>
+                <tr>
+                    <td>103</td>
+                    <td>Charlie Brown</td>
+                    <td>Finance</td>
+                    <td>$70,000</td>
+                </tr>
+                <tr>
+                    <td>104</td>
+                    <td>Diana Prince</td>
+                    <td>HR</td>
+                    <td>$65,000</td>
+                </tr>
+                <tr>
+                    <td>105</td>
+                    <td>Edward Wilson</td>
+                    <td>Operations</td>
+                    <td>$68,000</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h1>3.Style To-Do List</h1>
+    <div class="containertwo">
+        <div class="box one">
+            <h3 class="list">Morning</h3>
+            <form>
+                <input type="checkbox" id="task1">
+                <label for="task1">Prepare for the upcoming feature launch meeting</label><br>
+                <input type="checkbox" id="task2">
+                <label for="task2">Prioritize reported bugs with the development team</label><br>
+                <input type="checkbox" id="task3">
+                <label for="task3">Attend the daily standup meeting with the development team</label><br>
+            </form>
+        </div>
+        <div class="box two">
+            <h3>Afternoon</h3>
+            <form>
+                <input type="checkbox" id="task1">
+                <label for="task1">Review upcoming sprint tasks with the development team</label><br>
+                <input type="checkbox" id="task2">
+                <label for="task2">Analyze customer feedback from recent releases.</label><br>
+                <input type="checkbox" id="task3">
+                <label for="task3">Research competitor products and features</label><br>
+            </form>
+        </div>
+        <div class="box three">
+            <h3>Evening</h3>
+            <form>
+                <input type="checkbox" id="task1">
+                <label for="task1">Review and update product documentation.</label><br>
+                <input type="checkbox" id="task2">
+                <label for="task2">Respond to important emails and priorities communication.</label><br>
+                <input type="checkbox" id="task3">
+                <label for="task3">Compile a progress report for the leadership team.</label>
+            </form>
+        </div>
+    </div>
+
+    <h1>4.Navigation Menu</h1>
+    <nav class="containerthree">
+
+        <ul>
+            <li><a href="#">Home</li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">External Link</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <h1>5.Product Feature Comparison Table</h1>
+    <div class="containerfour">
+        <h2>Product Comparison</h2>
+        <div class="table-responsive">
+            <table class="comparison-table" border="1">
+                <thead>
+                    <tr>
+                        <th>Features</th>
+                        <th>Basic</th>
+                        <th>Premium</th>
+                        <th>Enterprise</th>
+                    </tr>
+
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Storage</td>
+                        <td><i class="bi bi-check-lg"></i>10GB</td>
+                        <td><i class="bi bi-check-lg"></i>50GB</td>
+                        <td><i class="bi bi-check-lg"></i>100GB</td>
+
+                    </tr>
+                    <tr>
+                        <td>Bandwidth</td>
+                        <td><i class="bi bi-check-lg"></i>100GB</td>
+                        <td><i class="bi bi-check-lg"></i>500GB</td>
+                        <td><i class="bi bi-check-lg"></i>1TB</td>
+                    </tr>
+                    <tr>
+                        <td>Support</td>
+                        <td><i class="bi bi-x-lg"></i>Desktop</td>
+                        <td><i class="bi bi-check-lg"></i>Email Support</td>
+                        <td><i class="bi bi-check-lg"></i>Phone & Email Support</td>
+                    </tr>
+                    <tr>
+                        <td>Price</td>
+                        <td>$9.99/month</td>
+                        <td class="highlight">$19.99/month</td>
+                        <td>$49.99/month</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+    <h1>6.stylish login & signup Forms</h1>
+    <div class="containerfive">
+
+        <div class="form-section login-section">
+            <h2>Welcome Back</h2>
+            <p>Login to your account</p>
+
+            <form>
+                <div class="input-box">
+                    <input type="email" required>
+                    <label>Email</label>
+                </div>
+
+                <div class="input-box">
+                    <input type="password" required>
+                    <label>Password</label>
+                </div>
+
+                <button class="btn">Login</button>
+            </form>
+        </div>
+
+
+        <div class="form-section signup-section">
+            <h2>Create Account</h2>
+            <p>Join us today</p>
+
+            <form>
+                <div class="input-box">
+                    <input type="text" required>
+                    <label>Full Name</label>
+                </div>
+
+                <div class="input-box">
+                    <input type="email" required>
+                    <label>Email</label>
+                </div>
+
+                <div class="input-box">
+                    <input type="password" required>
+                    <label>Password</label>
+                </div>
+
+                <button class="btn">Signup</button>
+            </form>
+        </div>
+
+    </div>
+
+    <h1>7.Responsive Pricing Cards</h1>.
+
+    <h1>Our Pricing Plans</h1>
+
+    <div class="pricing-container">
+
+
+        <div class="card basic">
+            <h2>Basic</h2>
+            <p class="price">$9/mo</p>
+            <ul>
+                <li> 5 Projects</li>
+                <li> Basic Support</li>
+                <li> Community Access</li>
+            </ul>
+            <button>Choose Plan</button>
+        </div>
+
+
+        <div class="card featured">
+            <div class="badge">Most Popular</div>
+            <h2>Pro</h2>
+            <p class="price">$29/mo</p>
+            <ul>
+                <li>20 Projects</li>
+                <li>Priority Support</li>
+                <li>Advanced Analytics</li>
+            </ul>
+            <button>Choose Plan</button>
+        </div>
+
+
+        <div class="card premium">
+            <h2>Premium</h2>
+            <p class="price">$49/mo</p>
+            <ul>
+                <li>Unlimited Projects</li>
+                <li> Dedicated Support</li>
+                <li> Full Analytics</li>
+            </ul>
+            <button>Choose Plan</button>
+        </div>
+
+    </div>
+    </section>
+
+    <h1>8.Responsive Image Gallery</h1>
+    <div class="gallery">
+        <div class="item"><img src="agri one.jpg" alt="Image 1" width="200px"></div>
+        <div class="item"><img src="agri.jpg" alt="Image 2" width="200px"></div>
+        <div class="item"><img src="dog.jpg" alt="Image 3" width="200px"></div>
+        <div class="item"><img src="industrial.jpeg" alt="Image 4" width="200px"></div>
+        <div class="item"><img src="industry.jpg" alt="Image 5" width="200px"></div>
+        <div class="item"><img src="images.jpg" alt="Image 6" width="200px"></div>
+    </div>
+
+
+
+</body>
+
+</html>

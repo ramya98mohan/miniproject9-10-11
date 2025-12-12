@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 11</title>
+</head>
+<style>
+    .containerone{
+        width: 200px;
+        height: 200px;
+        background-color: aquamarine;
+        position: static; bottom: 10px;
+        left: 30px;
+    }
+    .containertwo{
+        width:300px ;
+        height: 300px;
+        background-color: blueviolet;
+        position: relative; 
+        border: 1px solid rgb(20, 19, 19);
+    }
+    .box{
+         position: relative;
+         top: 50px;
+         left: 50px;
+         width: 100px;
+         height: 100px;
+         background-color: aqua;
+    }
+    .containerthree{
+        width: 500px;
+        height: 200px;
+        background-color: aqua;
+        position: absolute;
+    }
+    .box1{
+        position: absolute;
+        bottom: 10px;
+        right: 10px;
+    }
+    
+    .nav-bar{
+        border: 2px solid black;
+        height: 500px;
+    }
+    .nav-bar ul{
+        border: 2px solid black;
+        position: fixed;
+        top: 0;
+    }
+    .sticky{
+        position: sticky;
+        top: 0;
+        background-color: antiquewhite;
+        color: brown;
+        padding: 10px;
+        text-align: center;
+        
+    }
+     .scroll{
+        height: 1500px;
+        width: 100%;
+        border: 2px solid black;
+     }
+     
+     .containerfour{
+        position: relative;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 300px;
+        background-color: rgb(159, 222, 222);
+        z-index: 1;
+     }
+     .model{
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        width: 300px;
+        height:200px ;
+        background-color: rgb(237, 159, 226);
+        border: 1px solid black;
+        box-shadow: 0 0 10px rgba(red, green, blue, alpha);
+        z-index: 2;
+     }
+    .highlight {
+  position: relative; 
+  text-decoration: underline dashed; 
+  color: blue; 
+  cursor: help; 
+}
+
+.highlight::after {
+  content: attr(data-info); 
+  position: absolute; 
+  left: 0;
+  top: 100%; 
+  display: none; 
+  min-width: 200px;
+  border: 1px #aaaaaa solid;
+  border-radius: 5px;
+  background-color: #ffffcc;
+  padding: 8px;
+  color: black;
+  font-size: 14px;
+  z-index: 1; 
+  white-space: nowrap;
+}
+
+.highlight:hover::after,
+.highlight:focus::after { 
+  display: block; 
+}
+.modal-overlay {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 300px;
+  background-color: rgba(0, 0, 0, 0.5); 
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; 
+  border: 2px solid black;
+}
+
+.modal-content {
+  position: absolute; 
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  max-width: 500px;
+  width: 90%; 
+  text-align: center;
+}
+
+.close-button {
+  margin-top: 15px;
+  padding: 8px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.fixed-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    
+}
+.dropdown {
+  position: relative;
+  display: inline-block; 
+}
+.dropbtn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+.dropdown-content {
+  display: none; 
+  position: absolute; 
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1; 
+}
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block; 
+}
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: #3e8e41;
+}
+.wrapper {
+  display: flex; 
+}
+
+.main-content {
+  flex: 3; 
+  padding-right: 20px;
+}
+
+.sidebar {
+  flex: 1; 
+  position: sticky;
+  top: 0; /
+  align-self: flex-start; 
+  padding: 15px;
+  background-color: #f0f0f0;
+  border-left: 1px solid #ccc;
+}
+#fullscreenOverlay {
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  height: 100%; 
+  background-color: rgba(0, 0, 0, 0.7); 
+  z-index: 9999; 
+  display: none; 
+
+ 
+}
+.containerfive {
+  position: relative; 
+  width: 300px;
+  height: 200px;
+  border: 1px solid black;
+}
+
+.layer-one {
+  position: absolute; 
+  top: 20px;
+  left: 20px;
+  width: 150px;
+  height: 100px;
+  background-color: lightblue;
+  z-index: 1; 
+}
+
+.layer-two {
+  position: absolute; 
+  top: 50px;
+  left: 50px;
+  width: 150px;
+  height: 100px;
+  background-color: lightcoral;
+  z-index: 2; 
+}
+</style>
+<body>
+    <h1>1.Create a static element and observe how it behaves in the normal document flow.</h1>
+    <div class="containerone">
+        <h2>Static </h2>
+    </div>
+
+    <h1>2.Create a relative element and offset it using top and left.</h1>
+    <div class="containertwo">
+        <h2 class="box">Relative element</h2>
+    </div>
+
+    <h1>3.Add an absolute element inside a relative parent and position it in the bottom right corner.</h1>
+    <div class="containerthree">
+        <h2 class="box1">Absolute element</h2>
+    </div><br><br><br><br><br><br><br><br><br><br><br>
+
+    <h1>4.Create a fixed navigation bar that stays visible when scrolling.</h1>
+    <div class="nav-bar">
+        <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+
+    <h1>5.Add a sticky header that sticks to the top of the viewport when scrolling.</h1>
+    <div class="scroll">
+    <header class="sticky">
+        <h1>Sticky Position</h1>
+       
+    </header>
+     <main>
+            Sticky position is a CSS property that allows an element to behave like it's relatively positioned until it reaches a specific scroll threshold, at which point it becomes fixed to the viewport
+        </main>
+
+    </div>
+
+    <h1>6.Use z-index to position overlapping elements (e.g., a modal above a background).</h1>
+    <div class="containerfour">Background</div>
+    <div class="modal">
+        <button type="submit">Submit</button>
+    </div>
+
+    <h1>7.Create a highlighted text that reveals additional info on hover using ::after pseudo-element</h1>
+   <p>
+  Hover over this 
+  <span class="highlight" data-info="This is the additional, hidden information!">
+    highlighted text
+  </span> 
+  to see more.
+</p>
+
+    <h1>8.Build a modal window with absolute positioning and center it using transform.</h1>
+    <div class="modal-overlay">
+  <div class="modal-content">
+    <h2>Modal Title</h2>
+    <p>This is the content of the modal window.</p>
+    <button class="close-button">Close</button>
+  </div>
+</div>
+
+<h1>9.Position a footer at the bottom of the viewport using fixed.</h1>
+<body>
+    <main>
+        <h1>Content Above Footer</h1>
+    </main>
+
+    <footer class="fixed-footer">
+        <p>This is a fixed footer.</p>
+    </footer>
+</body>
+
+<h1>10.Create a dropdown menu using absolute positioning.</h1>
+<div class="dropdown">
+  <button class="dropbtn">Dropdown</button>
+  <div class="dropdown-content">
+    <a href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <a href="#">Link 3</a>
+  </div>
+</div>
+
+<h1>11.Add a sticky sidebar that remains visible while scrolling through content.</h1>
+<div class="wrapper">
+  <div class="main-content">
+    <p>Welcome to Vetri Technology Solution</p>
+  </div>
+  <div class="sidebar">
+    <h3>Navigation</h3>
+    <ul>
+      <li>Item 1</li>
+      <li>Item 2</li>
+      <li>Item 3</li>
+    </ul>
+  </div>
+</div>
+
+<h1>12.Build a full-screen overlay using fixed positioning.</h1>
+       <div id="fullscreenOverlay">
+  <p>This is a full-screen overlay!</p>
+  <button onclick="closeOverlay()">Close</button>
+</div>
+
+<h1>13.Combine relative, absolute, and z-index to create layered content. </h1>
+    <div class="containerfive">
+  <div class="layer-one">Layer One </div>
+  <div class="layer-two">Layer Two </div>
+</div>
+</body>
+</html>

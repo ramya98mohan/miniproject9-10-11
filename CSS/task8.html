@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 8</title>
+</head>
+<style>
+    .container{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        height: 100px;
+        border: 2px solid black;
+    }
+    .box{
+        width: 100px;
+        height: 50px;
+        background-color: lightcoral;
+        border: 1px solid;
+        text-align: center;
+    }
+   .flex-container {
+       display: flex; 
+       flex-direction: column; 
+       justify-content: space-around;
+    }
+    .item{
+        width: 100px;
+        height: 50px;
+        background-color: aqua;
+        border: 2px solid black;
+        text-align: center;
+    }
+    .container two {
+  display: flex;
+  justify-content: center;
+  height: 100px;
+  border: 2px solid #ccc;
+}
+
+.flex-item {
+  padding: 10px;
+  background-color: lightblue;
+  margin: 5px;
+}
+.container three{
+    display: flex;
+    justify-content: flex-end;
+    border: 2px solid #333;
+    padding: 10px;
+    width: 100%;
+    height: 100px; 
+}
+
+.flex-end {
+    background-color: rgb(182, 132, 24);
+    margin: 5px;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid rgb(12, 131, 78);
+}
+.container four{
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid rgb(76, 224, 128);
+  width: 100%;
+  height: 50%;
+}
+.justify{
+  border: 1px solid black;
+  background-color: palevioletred;
+  width: 200px;
+  padding: 10px;
+  margin: 10px;
+}
+.container five{
+       display: flex; 
+       flex-direction: column; 
+       align-items: flex-start;
+      
+}
+a{
+        width: 100px;
+        background-color: rgb(126, 202, 243);
+        border: 2px solid black;
+        text-align: center;
+        padding: 20px;
+}
+.navbar {
+    display: flex;             
+    justify-content: space-around; 
+    align-items: center;       
+    padding: 10px;           
+    color: white;              
+}
+
+.navbar a {
+    color: rgb(95, 39, 39);              
+    text-decoration: none;     
+    padding: 5px 10px;         
+    font-size: 18px;           
+    transition: color 0.3s;    
+}
+.navbar a:hover {
+    color: #4CAF50;         
+}
+.container six {
+  display: flex; 
+  align-items: center; 
+  height: 200px; 
+  border: 2px solid #ccc;
+}
+
+.center {
+  padding: 10px;
+  margin: 5px;
+  background-color: #f0f0f0;
+  border: 1px solid #333;
+}
+.container seven {
+    display: flex;
+    flex-wrap: wrap; 
+    height: 300px;  
+    width: 250px;   
+    border: 2px solid #ccc;
+    align-content: space-evenly; 
+}
+.row {
+    background-color: dodgerblue;
+    margin: 5px;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    flex: 1 0 100px; 
+}
+.container eight {
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+  height: 100vh;
+}
+.card{
+  border: 2px solid black;
+}
+.container nine {
+  display: flex;
+  gap: 80px; 
+  flex-wrap: wrap; 
+}
+
+.flex-item {
+  background-color: #f1f1f1;
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+.container ten {
+  display: flex; 
+  flex-wrap: wrap; 
+  border: 2px solid blue;
+  padding: 10px;
+  width: 100%; 
+}
+
+.size {
+  background-color: lightgray;
+  margin: 5px;
+  padding: 20px;
+  min-width: 100px; 
+  flex-grow: 1; 
+}
+footer {
+    background-color: #333; 
+    color: white;
+    padding: 20px 0;
+    width: 100%;
+}
+.footer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; 
+    max-width: 1200px;
+    margin: 0 auto; 
+    padding: 0 15px;
+}
+.footer-container a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px; 
+    margin: 5px; 
+    transition: color 0.3s;
+}
+
+.footer-container a:hover,
+.footer-container a:focus {
+    color: #4CAF50; 
+}
+</style>
+<body>
+    <h1>1.Create a container and apply display: flex to arrange child elements horizontally.</h1>
+    <div class="container">
+        <div class="box">Hai</div>
+        <div class="box">Hello</div>
+        <div class="box">Welcome</div>
+    </div>
+
+    <h1>2.Change the direction of the flex items to column using flex- direction.</h1>
+    <div class="flex-container">
+  <div class="item">Item 1</div>
+  <div class="item">Item 2</div>
+  <div class="item">Item 3</div>
+</div>
+
+    <h1>3.Center-align flex items along the main axis using justify-content: center.</h1>
+     <div class="container two">
+         <div class="flex-item">HTML</div>
+         <div class="flex-item">CSS</div>
+         <div class="flex-item">JAVA</div>
+    </div>
+
+    <h1>4.Align flex items at the end of the container using justify-content: flex-end.</h1>
+     <div class="container three">
+        <div class="flex-end">Flex direction</div>
+        <div class="flex-end">Justify content</div>
+        <div class="flex-end">Align items</div>
+    </div>
+
+    <h1>5.Use justify-content: space-between to evenly space out child elements.</h1>
+    <div class="container four">
+      <div class="justify">Block is element that occupay the full width of its parent container</div>
+      <div class="justify">inline means it did not start with new line</div>
+      <div class="justify">inline blick means it combain both of inline and block</div>
+    </div>
+
+    <h1>6.Create a vertical sidebar using flex-direction: column and align- items: flex-start.</h1>
+    <div class="container five">
+      <a href="#home">Home</a>
+      <a href="#profile">Profile</a>
+      <a href="settings">Settings</a>
+      <a href="help">Help</a>
+      <a href="logout">Logout</a>
+    </div>
+
+    <h1>7.Add a navigation bar with horizontally spaced links using justify- content: spacearound.</h1>
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <h1>8.Center-align all child elements along the cross axis using align- items: center.</h1>
+<div class="container six">
+  <div class="center">Item 1</div>
+  <div class="center">Item 2</div>
+  <div class="center">Item 3</div>
+</div>
+
+    <h1>9.Wrap items in a flex container and align the rows using align- content.</h1>
+    <div class="container seven">
+    <div class="row">Item 1</div>
+    <div class="row">Item 2</div>
+    <div class="row">Item 3</div>
+    <div class="row">Item 4</div>
+    <div class="row">Item 5</div>
+    <div class="row">Item 6</div>
+    <div class="row">Item 7</div>
+</div>
+
+<h1>10.Combine justify-content and align-items to center a card both horizontally and vertically.</h1>
+<div class="container eight">
+  <div class="card">Content</div>
+  <div class="card">Padding</div>
+  <div class="card">Border</div>
+  <div class="card">Margin</div>
+</div>
+
+<h1>11.Use gap to add spacing between flex items in a container.</h1>
+<div class="container nine">
+  <div class="flex-item">Item 1</div>
+  <div class="flex-item">Item 2</div>
+  <div class="flex-item">Item 3</div>
+  <div class="flex-item">Item 4</div>
+</div>
+
+<h1>12.Create a flex container that automatically wraps items when the container size is reduced.</h1>
+   <div class="container ten">
+  <div class="size">Item 1</div>
+  <div class="size">Item 2</div>
+  <div class="size">Item 3</div>
+  <div class="size">Item 4</div>
+  <div class="size">Item 5</div>
+</div>
+
+<h1>13.Build a responsive footer with links aligned at the center using display: flex. </h1>
+ <footer>
+        <nav class="footer-container">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+            <a href="#privacy">Privacy Policy</a>
+        </nav>
+    </footer>
+</body>
+</html>

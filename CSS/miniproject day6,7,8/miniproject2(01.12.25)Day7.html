@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINIPROJECT2(DAY7)</title>
+</head>
+<style>
+    /*Task1*/
+    .nav-bar{
+        background-color: #333;
+        padding: 1em;
+        text-align: center;
+    }
+    .nav-bar ul{
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+    .nav-bar li{
+        display: inline-block;
+        margin-right: 20px;
+    }
+    .nav-bar a{
+        color: #fff;
+        text-decoration: none;
+        transition: color 0.2s ease;
+    }
+    .nav-bar a:hover{
+        color: #0fc227;
+    }
+    /*Task2*/
+    .containerone{
+       background: linear-gradient(to bottom right, #0d72ac, #043566);
+  height: 50vh;
+  padding: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 700px;
+    }
+.login-container{
+    justify-content: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 300px;
+}
+.login-container h2{
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+.login-container input[type="text"],
+.login-container input[type="password"]{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+.login-container button{
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.login-container button:hover{
+    background-color: #0056b3;
+}
+/*Task3*/
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.gallery img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+/*Task4*/
+.vetri {
+  background-color: #f7f7f7;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  margin: auto;
+  position: relative;
+  top: 50px;
+  background: linear-gradient(to bottom right, #fbe9e9, #fff);
+}
+
+.vetri h1 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.vetri p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.vetri button {
+  background-color: #ff7f50;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.containertwo{
+     background: linear-gradient(to bottom right, #d9534f, #ff7f50);
+  height: 50vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 800px;
+
+}
+/*Task5*/
+.pricing-table {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.pricing-card {
+  background-color: #c515b4;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 250px;
+}
+
+.pricing-card.highlight {
+  background: linear-gradient(to bottom, #4CAF50, #8BC34A);
+  color: #fff;
+}
+
+.pricing-card h2 {
+  margin-top: 0;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pricing-card li {
+  margin-bottom: 10px;
+}
+.pricing-card button {
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+/*Task6*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #4CAF50, #8BC34A);
+  padding: 10px 20px;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.nav-links li {
+  margin-right: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #b21010;
+}
+/*Task7*/
+.forms-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-form, .signup-form {
+  background-color: #f7f7f7;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 250px;
+}
+
+.login-form h2, .signup-form h2 {
+  margin-top: 0;
+}
+
+.login-form input, .signup-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.login-form button, .signup-form button {
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.login-form button:hover, .signup-form button:hover {
+  background-color: #3e8e41;
+}
+/*Task8*/
+.contact-section {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.map {
+  width: 50%;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.contact-form {
+  width: 50%;
+  background-color: #f7f7f7;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.contact-form h2 {
+  margin-top: 0;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.contact-form button:hover {
+  background-color: #3e8e41;
+}
+
+</style>
+<body>
+    <h1>1.Building Navigation Bar</h1>
+    <nav class="nav-bar">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    <h1>2.Flexbox Login Form</h1>
+    <div class="containerone">
+    <div class="login-container">
+        <h2>Login</h2>
+        <input type="text" placeholder="username"><br><br>
+        <input type="password" placeholder="password"><br><br>
+        <button>Login</button>
+    </div>
+    </div>
+
+    <h1>3.Flex Box Gallery</h1>
+    <div class="gallery">
+  <img src="dog.jpg" alt="Image 1">
+  <img src="person1.jpeg" alt="Image 2">
+  <img src="industrial.jpeg" alt="Image 3">
+  <img src="agri one.jpg" alt="Image 4">
+  <img src="beautiful-flowers-rose.webp" alt="Image 5">
+</div>
+
+<h1>4.Centered Card</h1>
+<div class="containertwo">
+<div class="vetri">
+    <h1>Welcome to Vetri Tech</h1>
+    <p>Your success starts here. Join us and build your future!</p>
+    <button>Get Started</button>
+</div>
+</div>
+
+<h1>5.Flexbox Pricing Table</h1>
+<div class="pricing-table">
+  <div class="pricing-card">
+    <h2>Basic</h2>
+    <p>$9.99/month</p>
+    <ul>
+      <li>1 User</li>
+      <li>1 Project</li>
+      <li>100 MB Storage</li>
+    </ul>
+    <button>Sign Up</button>
+  </div>
+  <div class="pricing-card highlight">
+    <h2>Premium</h2>
+    <p>$19.99/month</p>
+    <ul>
+      <li>5 Users</li>
+      <li>5 Projects</li>
+      <li>1 GB Storage</li>
+    </ul>
+    <button>Sign Up</button>
+  </div>
+  <div class="pricing-card">
+    <h2>Enterprise</h2>
+    <p>$49.99/month</p>
+    <ul>
+      <li>10 Users</li>
+      <li>10 Projects</li>
+      <li>5 GB Storage</li>
+    </ul>
+    <button>Sign Up</button>
+  </div>
+</div>
+
+<h1> 6.Flexbox Navigation Bar  </h1>
+<nav class="navbar">
+  <div class="logo">Logo</div>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<h1>7.Sign-up form</h1>
+<div class="forms-container">
+  <form class="login-form">
+    <h2>Login</h2>
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button>Login</button>
+  </form>
+  <form class="signup-form">
+    <h2>Sign Up</h2>
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button>Sign Up</button>
+  </form>
+</div>
+
+<h1>8.Contact Section</h1>
+<div class="contact-section">
+  <div class="map">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.236719811955!2d77.59456331475586!3d12.971598990881058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c5f9e4d1%3A0x9a1d3355b8d5c2e1!2sBengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1643723904171!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+  <div class="contact-form">
+    <h2>Get in Touch</h2>
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button>Send Message</button>
+  </div>
+</div>
+</body>
+</html>

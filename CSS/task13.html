@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 13</title>
+</head>
+<style>
+  /*Task 1*/
+  .color {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100px;
+    margin: 0;
+    transition: background-color 0.5s ease; 
+    background-color: rgb(85, 174, 204);
+    color: white;
+    text-align: center;
+  }
+
+    @media (min-width: 601px) and (max-width: 1024px) {
+     .color{ background-color: lightgreen;}
+    }
+
+    @media (min-width: 1025px) {
+     .color{ background-color: lightcoral;}
+    }
+  
+
+
+  /*Task 2*/
+  .heading {
+    font-size: 20px;
+  }
+
+  .phara {
+    font-size: 14px;
+  }
+
+  @media(min-wid:768px) {
+    .heading {
+      font-size: 30px;
+    }
+
+    .phara {
+      font-size: 18px;
+    }
+  }
+
+  @media(min-width:1024px) {
+    .heading {
+      font-size: 40px;
+    }
+
+    .phara {
+      font-size: 22px;
+    }
+  }
+
+  /*Task 3*/
+  nav {
+    background-color: aquamarine;
+    color: blueviolet;
+    padding: 1em;
+    text-align: center;
+  }
+
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav li {
+    margin-bottom: 10px;
+  }
+
+  nav a {
+    color: blueviolet;
+    text-decoration: none;
+  }
+
+  nav a:hover {
+    color: cadetblue;
+  }
+
+  @media(min-width:768px) {
+    nav {
+      text-align: left;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    nav li {
+      margin-bottom: 0;
+      margin-right: 20px;
+    }
+  }
+
+  /*Task 4*/
+  .responsive-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  @media only screen and (min-width: 577px) {
+    .responsive-img {
+      width: 50%;
+    }
+  }
+
+
+  @media only screen and (min-width: 1025px) {
+    .responsive-img {
+      width: 25%;
+    }
+  }
+
+  /*Task 5*/
+  .container {
+    display: grid;
+    gap: 1rem;
+    /* Adjust gap as needed */
+  }
+
+  /* Mobile: Stack items vertically (default for grid) */
+  .item {
+    background-color: lightblue;
+    /* Example styling */
+    padding: 1rem;
+    text-align: center;
+  }
+
+  /* Tablet: Two columns */
+  @media (min-width: 768px) {
+    .container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  /* Desktop: Three columns */
+  @media (min-width: 1024px) {
+    .container {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  /*Task 6*/
+  .responsive-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  @media screen and (min-width: 768px) {
+    .responsive-btn {
+      padding: 15px 30px;
+      font-size: 20px;
+    }
+  }
+
+  /*Task 7*/
+  .my-element {
+    display: none;
+  }
+
+
+  @media (min-width: 768px) {
+    .my-element {
+      display: block;
+    }
+  }
+
+  /*Task 9*/
+  .footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0;
+    background-color: #333;
+    color: white;
+  }
+
+  .footer-item {
+    padding: 10px;
+    text-align: center;
+  }
+
+
+  @media (min-width: 768px) {
+    .footer-container {
+      flex-direction: row;
+      justify-content: space-around;
+    }
+  }
+
+  /*Task 10*/
+  .image-container img {
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    filter: grayscale(100%);
+  }
+
+  @media (min-width: 768px) {
+    .image-container img:hover {
+      transform: scale(1.05);
+      filter: grayscale(0%);
+    }
+  }
+
+  .my-button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  @media (min-width: 768px) {
+    .my-button:hover {
+      background-color: #17cd3e;
+    }
+  }
+
+  /*Task 11*/
+  .responsive-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .form-group label {
+    margin-bottom: 5px;
+  }
+
+  @media (min-width: 768px) {
+    .responsive-form {
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .form-group {
+      flex-direction: row;
+      align-items: center;
+      width: calc(50% - 10px);
+    }
+
+    .form-group label {
+      flex: 0 0 100px;
+      margin-right: 10px;
+      margin-bottom: 0;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      flex: 1;
+    }
+  }
+
+  /*Task 12*/
+  .containerone {
+    background-color: aqua;
+    border: 2px solid black;
+    width: 50%;
+    height: 200px;
+    padding: 100px;
+  }
+
+  @media print {
+    .containerone {
+      background-color: none;
+      background-color: none;
+      color: #000;
+
+    }
+  }
+@media print{
+        .imageprint{
+          display: none;
+        }
+}
+  
+
+  /*Task 13*/
+  .containertwo {
+    background-color: #f2f2f2;
+  }
+
+  @media (min-width: 768px) {
+    .containertwo {
+      background-color: #ccc;
+    }
+
+    @media (orientation: landscape) {
+      .containertwo {
+        background-color: #aaa;
+      }
+
+      .style {
+        width: 80%;
+        margin: 0 auto;
+      }
+    }
+  }
+
+  @media (min-width: 1920px) {
+    .containertwo {
+      background-color: #666;
+    }
+
+    .style {
+      width: 1200px;
+      margin: 0 auto;
+    }
+  }
+</style>
+
+<body>
+  <h1 class="background">1.Create a webpage where the background color changes </h1>
+  <p class="color">Resize your browser window to see the background color change!</p>
+
+  <h1 class="heading">2.Adjust the font size of headings and paragraphs based on screen sizes:</h1>
+  <p class="phara">This is a responsive pharagaraph</p>
+
+  <h1>3.Responsive Navigation Bar Design a navigation bar that:</h1>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <h1>4.Image Resizing Create an image that: </h1>
+  <img class="responsive-img" src="nature 2.jpg">
+
+  <h1>5.Use Grid or Flexbox to create a layout that:</h1>
+  <div class="container">
+    <div class="item">Item 1</div>
+    <div class="item">Item 2</div>
+    <div class="item">Item 3</div>
+    <div class="item">Item 4</div>
+    <div class="item">Item 5</div>
+    <div class="item">Item 6</div>
+  </div>
+
+  <h1>6.Responsive Button Sizes Create buttons that:</h1>
+  <button class="responsive-btn">Click Me</button>
+
+  <h1>7.Hide a specific element(eg:sidebar)on mobile and show it only on tablets and desktops.</h1>
+  <div class="my-element">
+    Welcome
+  </div>
+
+  <h1>9.Responsive Footer Create a footer where:</h1>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-item">Item 1</div>
+      <div class="footer-item">Item 2</div>
+      <div class="footer-item">Item 3</div>
+      <div class="footer-item">Item 4</div>
+    </div>
+  </footer>
+
+  <h1>10.Add hover effects to buttons and images that are active only on larger screens.</h1>
+  <div class="image-container">
+    <img src="industry.jpg" alt="Image" width="200px">
+  </div>
+
+  <button class="my-button" type="submit">submit</button>
+
+  <h1>11.Create a form layout.</h1>
+  <form class="responsive-form">
+    <div class="form-group">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name">
+    </div>
+    <div class="form-group">
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email">
+    </div>
+    <div class="form-group">
+      <label for="message">Message:</label>
+      <textarea id="message" name="message"></textarea>
+    </div>
+    <button type="submit">Submit</button>
+  </form>
+
+  <h1>12.Apply a media query for print </h1>
+  <div class="containerone">
+    <nav class="print">
+      <ul>
+        <li><a href="#">Home</a></li><br>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <img src="color-wheel-1.jpg" class="imageprint" width="200px">
+  </div>
+
+  <h1>13.Use nested media queries to create specific styles </h1>
+  <div class="containertwo">
+    <p class="style">Hai</p>
+  </div>
+
+</body>
+
+</html>

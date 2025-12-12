@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 9</title>
+</head>
+<style>
+/*Task 1*/
+.flex-container {
+  display: flex; 
+  width: 50%; 
+  height: 100px; 
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+}
+
+.flex-item {
+  padding: 20px;
+  background-color: #007bff;
+  color: white;
+  margin: 5px;
+  text-align: center;
+  flex-basis: 0; 
+}
+.item-1 {
+  flex-grow: 1; 
+}
+.item-2 {
+  flex-grow: 3; 
+}
+.item-3 {
+  flex-grow: 1; 
+}
+/*task 2*/
+.container {
+  display: flex;
+  border: 2px solid #ccc;
+}
+
+.item {
+  flex: 1;
+  padding: 20px;
+  background: lightblue;
+  border: 1px solid blue;
+}
+.fixed {
+  flex-shrink: 0;
+  width: 200px;
+  background: lightcoral;
+}
+
+/*task 3*/
+.container two{
+  display: flex;
+  border: 3px solid black;
+  flex-wrap: wrap;
+  justify-content: space-between;
+
+}
+.flex-basis{
+   flex-basis: 200px;
+   background-color: gray;
+   border: 2px solid black;
+   padding: 20px;
+   margin: 10px;
+}
+/*task 4*/
+    .container three {
+        display: flex;
+        border: 1px solid black;
+    }
+    .order{
+      border: 2px solid black;
+      padding: 20px;
+      margin: 10px;
+    }
+   .item-1 {
+        order: 2; 
+    }
+   .item-2 {
+        order: 3;
+    }
+   .item-3 {
+        order: 1; 
+    }
+    /*task 5*/
+    .container four{
+      display: flex;
+      height: 200px;
+      background-color: #007bff;
+      align-items: flex-start;
+      border: 2px solid black;
+    }
+    .align-self{
+      background-color: rgb(211, 33, 158);
+      color: wheat;
+      padding: 20px;
+      margin: 10px;
+    }
+    .center{
+      align-self: center;
+    }
+/*task 6*/
+.outer-container {
+  display: flex;
+  justify-content: space-around; 
+  align-items: center; 
+  border: 2px solid blue;
+  padding: 10px;
+  height: 150px; 
+}
+
+.inner-container {
+  display: flex;
+  flex-direction: column; 
+  justify-content: center;
+  align-items: flex-start; 
+  border: 2px solid green;
+  padding: 5px;
+  background-color: lightgreen;
+}
+
+.item-one,
+.item-two,
+.inner-item {
+  background-color: lightgray;
+  margin: 5px;
+  padding: 10px;
+  border: 1px solid gray;
+}
+/*task 7*/
+.navbar {
+  background-color: #333;
+  padding: 10px 0;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  justify-content: space-around; 
+  align-items: center; 
+}
+
+.nav-item {
+  padding: 10px 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.nav-item.logo {
+  font-weight: bold;
+}
+
+.flex-grow-item {
+  flex-grow: 2; 
+  text-align: center; 
+}
+  .nav-list {
+    flex-direction: column;
+    align-items: flex-start; 
+  }
+
+  .nav-item {
+    width: 100%; 
+    text-align: left;
+    border-bottom: 1px solid #555; 
+  }
+
+  .nav-item:last-child {
+    border-bottom: none;
+  }
+
+  .flex-grow-item {
+    flex-grow: 0; 
+  }
+  /*task 8*/
+  .flex-container {
+  display: flex;
+  width: 100%; 
+}
+.column {
+  flex-basis: 0; 
+  padding: 20px;
+  border: 1px solid #592626;
+  text-align: center;
+  color: #592626;
+}
+.column-1,
+.column-3 {
+  flex-grow: 1; 
+}
+.column-2 {
+  flex-grow: 2; 
+}
+/*task 9*/
+.container four {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 10px; 
+  width: 100px;
+}
+
+.size {
+  flex-basis: 200px; 
+  flex-grow: 1; 
+  background-color: lightblue;
+  padding: 20px;
+  text-align: center;
+}
+/*task 10*/
+.flex-container one {
+  display: flex;
+  height: 200px; 
+  align-items: center; 
+}
+
+.specific {
+  width: 50px;
+  height: 50px;
+  background-color: lightblue;
+  margin: 5px;
+  padding: 20px;
+}
+
+.special-item {
+  align-self: flex-start; 
+  background-color: lightcoral;
+}
+/*task 11*/
+.flex-container {
+    display: flex;
+    background-color: #f1f1f1;
+    padding: 20px;
+    border: 1px solid #ccc;
+    height: 150px;
+}
+
+.flex-item {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    font-size: 18px;
+    transition: flex-basis 0.3s, flex-grow 0.3s;
+}
+.item-1 {
+    flex: 1 1 150px;
+    background-color: #008CBA;
+}
+.item-2 {
+    flex: 2 0 100px;
+    background-color: #f44336;
+}
+.item-3 {
+    flex: auto;
+    background-color: #555555;
+}
+/*task 12*/
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+.card-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.card-content {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  gap: 8px;
+}
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #fafafa;
+  border-top: 1px solid #ddd;
+}
+.card-footer button {
+  border: none;
+  background: #007bff;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.card-footer button:hover {
+  background: #0056b3;
+}
+/*task 13*/
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: #f2f2f2;
+  padding: 20px;
+}
+.flex-wrap {
+  display: flex;
+  flex-wrap: wrap;           
+  gap: 15px;              
+  justify-content: center;   
+}
+.gallery  {
+  background: #4A90E2;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+  flex: 1 1 250px;  
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+.gallery :hover {
+  transform: scale(1.05);
+}
+
+</style>
+<body>
+    <h1>1.Create a flex container with items that grow differently using flex-grow.</h1>
+   <div class="flex-container">
+  <div class="flex-item item-1">Good Morning</div>
+  <div class="flex-item item-2">Good Afternoon</div>
+  <div class="flex-item item-3">Good Evening</div>
+</div>
+
+    <h1>2.Use flex-shrink to prevent certain items from shrinking in a responsive layout.</h1>
+    <div class="container one">
+  <div class="item fixed">Fixed Width</div>
+  <div class="item">Flexible Item 1</div>
+  <div class="item">Flexible Item 2</div>
+</div>
+
+
+     <h1> 3.Set a default width for a flex item using flex-basis.</h1>
+     <div class="container two">
+       <div class="flex-basis">Inline CSS</div>
+       <div class="flex-basis">Internal CSS</div>
+       <div class="flex-basis">External CSs</div>
+       <div class="flex-basis">Universal Selector</div>
+       <div class="flex-basis">Type selector</div>
+     </div>
+
+     <h1>4.Reorder flex items using the order property.</h1>
+         <div class="container three">
+        <div class="order item-1">Item 1</div>
+        <div class="order item-2">Item 2</div>
+        <div class="order item-3">Item 3</div>
+    </div>
+
+    <h1>5.Align a single flex item to the center using align-self.</h1>
+    <div class="container four">
+      <div class="align-self">HTML</div>
+      <div class="align-self center">CSS</div>
+      <div class="align-self">JAVA SCRIPT</div>
+    </div>
+
+    <h1>6.Create a nested flexbox layout where the outer container is horizontal, and the inner container is vertical.</h1>
+   <div class="outer-container">
+  <div class="item-one">Item 1</div>
+  <div class="inner-container">
+    <div class="inner-item"> Item A</div>
+    <div class="inner-item">Item B</div>
+    <div class="inner-item"> Item C</div>
+  </div>
+  <div class="item-two">Item 2 </div>
+</div>
+
+<h1>7.Build a responsive navigation bar where one item takes up more space using flexgrow.</h1>
+<nav class="navbar">
+  <ul class="nav-list">
+    <li class="nav-item logo">Logo</li>
+    <li class="nav-item">Home</li>
+    <li class="nav-item">About</li>
+    <li class="nav-item flex-grow-item">Products</li>
+    <li class="nav-item">Contact</li>
+  </ul>
+</nav>
+
+<h1>8.Create a three-column layout where one column is twice the size of the others using flex-grow.</h1>
+<div class="flex-container">
+  <div class="column column-1">Column 1</div>
+  <div class="column column-2">Column 2 </div>
+  <div class="column column-3">Column 3</div>
+</div>
+
+<h1>9.Apply flex-basis to create a grid of items with consistent starting sizes.</h1>
+    <div class="container five">
+  <div class="size">Item 1</div>
+  <div class="size">Item 2</div>
+  <div class="size">Item 3</div>
+  <div class="size">Item 4</div>
+  <div class="size">Item 5</div>
+</div>
+
+<h1>10.Use align-self to align specific items differently in a flex container.</h1>
+<div class="flex-container one">
+  <div class="specific">Item 1</div>
+  <div class="specific special-item">Item 2 </div>
+  <div class="specific">Item 3</div>
+</div>
+
+<h1>11.Combine flex-grow, flex-shrink, and flex-basis in a single flex shorthand property.</h1>
+<div class="flex-container">
+        <div class="flex-item item-1">Item 1 </div>
+        <div class="flex-item item-2">Item 2 </div>
+        <div class="flex-item item-3">Item 3</div>
+    </div>
+
+    <h1>12.Create a card layout with an image, content, and footer using nested flex containers.</h1>
+     <div class="card">
+    <div class="card-image">
+      <img src="tree.jpeg" alt="tree image">
+    </div>
+
+    <div class="card-content">
+      <h2>Card Title</h2>
+      <p>
+        Trees are vital to life on Earth, providing essential resources and environmental benefits like oxygen, food, and shelter. They help clean the air, prevent soil erosion, and regulate the climate, while also offering products like wood for furniture and paper. 
+      </p>
+    </div>
+
+    <div class="card-footer">
+      <button>Like</button>
+      <button>Share</button>
+    </div>
+  </div>
+
+  <h1>13.Design a responsive gallery where items wrap to new rows using flex-wrap. </h1>
+<div class="flex-wrap">
+    <div class="gallery">1</div>
+    <div class="gallery">2</div>
+    <div class="gallery">3</div>
+    <div class="gallery">4</div>
+    <div class="gallery">5</div>
+    <div class="gallery">6</div>
+    <div class="gallery">7</div>
+    <div class="gallery">8</div>
+    <div class="gallery">9</div>
+  </div>
+</body>
+</html>
